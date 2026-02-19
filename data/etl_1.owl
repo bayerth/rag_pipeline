@@ -1,0 +1,455 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/thomasbayer/ontologies/etl/v1"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/thomasbayer/ontologies/etl/v1">
+    <Prefix name="" IRI="http://www.semanticweb.org/thomasbayer/ontologies/etl/v1/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Database"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Datasource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Datatarget"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ELT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ETL"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Extraction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#File"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#First"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#First1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Last"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Last1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Loading"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Memory"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NotFirst"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NotFirst2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NotLast"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Process"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Storage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Transformation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Workstep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#assigned_storage"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#belongs_to"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#extracts_from"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_extraction"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_loading"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_predecessor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_source"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_successor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_target"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_transform"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_workstep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#loads_to"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#storage_uri"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#athena_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#bucket_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#etl_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#w1_extract"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#w1_load"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#w1_transform_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#w_isolated"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#First"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Workstep"/>
+            <ObjectComplementOf>
+                <ObjectMinCardinality cardinality="1">
+                    <ObjectProperty IRI="#has_predecessor"/>
+                    <Class IRI="#Workstep"/>
+                </ObjectMinCardinality>
+            </ObjectComplementOf>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#First1"/>
+        <ObjectComplementOf>
+            <Class IRI="#NotFirst"/>
+        </ObjectComplementOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Last"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#has_successor"/>
+            <Class IRI="#Workstep"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Last1"/>
+        <ObjectComplementOf>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#has_successor"/>
+                <Class IRI="#Workstep"/>
+            </ObjectSomeValuesFrom>
+        </ObjectComplementOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#NotFirst"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="#has_predecessor"/>
+            <Class IRI="#Workstep"/>
+        </ObjectMinCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#NotLast"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#has_successor"/>
+            <Class IRI="#Workstep"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#Database"/>
+        <Class IRI="#Storage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ELT"/>
+        <Class IRI="#Process"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ETL"/>
+        <Class IRI="#Process"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Extraction"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#File"/>
+        <Class IRI="#Storage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#First"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#First1"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Last"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Last1"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Loading"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Memory"/>
+        <Class IRI="#Storage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NotFirst"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NotFirst2"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NotLast"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Transformation"/>
+        <Class IRI="#Workstep"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Database"/>
+        <Class IRI="#File"/>
+        <Class IRI="#Memory"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ELT"/>
+        <Class IRI="#ETL"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Extraction"/>
+        <Class IRI="#Loading"/>
+        <Class IRI="#Transformation"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Database"/>
+        <NamedIndividual IRI="#athena_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#File"/>
+        <NamedIndividual IRI="#bucket_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ETL"/>
+        <NamedIndividual IRI="#etl_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Extraction"/>
+        <NamedIndividual IRI="#w1_extract"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Workstep"/>
+        <NamedIndividual IRI="#w_isolated"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#has_workstep"/>
+        <NamedIndividual IRI="#etl_1"/>
+        <NamedIndividual IRI="#w1_extract"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#has_predecessor"/>
+        <NamedIndividual IRI="#w1_load"/>
+        <NamedIndividual IRI="#w1_transform_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#has_predecessor"/>
+        <NamedIndividual IRI="#w1_transform_1"/>
+        <NamedIndividual IRI="#w1_extract"/>
+    </ObjectPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#assigned_storage"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#belongs_to"/>
+        <ObjectProperty IRI="#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#extracts_from"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_extraction"/>
+        <ObjectProperty IRI="#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_loading"/>
+        <ObjectProperty IRI="#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_predecessor"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_source"/>
+        <ObjectProperty IRI="#assigned_storage"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_source"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_target"/>
+        <ObjectProperty IRI="#assigned_storage"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_target"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_transform"/>
+        <ObjectProperty IRI="#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_workstep"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#loads_to"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#belongs_to"/>
+        <ObjectProperty IRI="#has_workstep"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_predecessor"/>
+        <ObjectProperty IRI="#has_successor"/>
+    </InverseObjectProperties>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#has_successor"/>
+    </AsymmetricObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#has_successor"/>
+    </IrreflexiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assigned_storage"/>
+        <Class IRI="#Workstep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#extracts_from"/>
+        <Class IRI="#Extraction"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_predecessor"/>
+        <Class IRI="#Workstep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_source"/>
+        <Class IRI="#Process"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_successor"/>
+        <Class IRI="#Workstep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_target"/>
+        <Class IRI="#Process"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_workstep"/>
+        <Class IRI="#Process"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#loads_to"/>
+        <Class IRI="#Loading"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#assigned_storage"/>
+        <Class IRI="#Datasource"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#extracts_from"/>
+        <Class IRI="#Storage"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_extraction"/>
+        <Class IRI="#Extraction"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_loading"/>
+        <Class IRI="#Loading"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_predecessor"/>
+        <Class IRI="#Workstep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_source"/>
+        <Class IRI="#Storage"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_successor"/>
+        <Class IRI="#Workstep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_target"/>
+        <Class IRI="#Datasource"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_target"/>
+        <Class IRI="#Storage"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_transform"/>
+        <Class IRI="#Transformation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_workstep"/>
+        <Class IRI="#Workstep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#loads_to"/>
+        <Class IRI="#Storage"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#storage_uri"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="#storage_uri"/>
+        <Class IRI="#Datasource"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#storage_uri"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+

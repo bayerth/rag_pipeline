@@ -1,0 +1,30 @@
+{
+  "lehrveranstaltungen_legende": {
+    "lehrformen": {
+      "V": "Vorlesung",
+      "Ü": "Übung",
+      "V+Ü": "Vorlesung mit integrierter Übung",
+      "P": "Praktikum",
+      "S": "Seminar"
+    },
+    "pruefungsleistungen": {
+      "K60": "Klausur mit Dauer 60 Minuten",
+      "K90": "Klausur mit Dauer 90 Minuten",
+      "K120": "Klausur mit Dauer 120 Minuten",
+      "K(xx)": "Klausur mit variabler Dauer in Minuten",
+      "T60": "Testat mit Dauer 60 Minuten",
+      "T90": "Testat mit Dauer 90 Minuten",
+      "T120": "Testat mit Dauer 120 Minuten",
+      "T(xx)": "Testat mit variabler Dauer in Minuten",
+      "PA": "Praktische Arbeit",
+      "D": "Dokumentation",
+      "PF": "Portfolio",
+      "B": "Bachelorprüfung",
+      "BA": "Bachelorarbeit"
+    },
+    "weitere_abkuerzungen": {
+      "ECTS": "Anzahl der zu erreichenden Leistungspunkte (§ 3)",
+      "SWS": "Anzahl der Semesterwochenstunden"
+    }
+  }
+}

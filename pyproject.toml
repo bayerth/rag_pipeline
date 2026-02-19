@@ -1,0 +1,27 @@
+[project]
+name = "rag-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai",
+    "jupyter>=1.1.1",
+    "ollama",
+    "openai>=2.16.0",
+    "requests",
+    "xai-sdk",
+    "python-dotenv>=1.0.0",
+    "mysql-connector-python",
+    "smolagents[openai,tools,transformers]>=1.24.0",
+    "sqlalchemy>=2.0.46",
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "pymysql>=1.1.2",
+    "mcp>=1.26.0",
+    "fastmcp>=3.0.0b1",
+    "torch>=2.10.0",
+    "transformers>=4.57.6",
+    "boto3>=1.42.43",
+    "lmstudio>=1.5.0",
+]

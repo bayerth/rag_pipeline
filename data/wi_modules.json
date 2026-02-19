@@ -1,0 +1,295 @@
+{
+  "studiengang": "Wirtschaftsinformatik",
+  "abschluss": "Bachelor of Science",
+  "grundstudium": {
+    "semester": [
+      1,
+      2,
+      3
+    ],
+    "module": [
+      {
+        "kategorie": "Betriebswirtschaftslehre",
+        "modul": "Einführung in die Wirtschaftswissenschaften",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 1
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Einführung in die Wirtschaftsinformatik",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 1
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Webtechniken",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "PF",
+        "fachsemester": 1
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Programmieren",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 1
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Programmieren Praktikum",
+        "lehrform": "P",
+        "ects_sws": "5/4",
+        "pruefung": "PF",
+        "fachsemester": 1
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Lineare Algebra",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 1
+      },
+      {
+        "kategorie": "Betriebswirtschaftslehre",
+        "modul": "Marketing",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 2
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Geschäftsprozesse",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 2
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Algorithmen und Datenstrukturen",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 2
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Programmierwerkstatt",
+        "lehrform": "P",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 2
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Statistik und Wirtschaftsmathematik",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 2
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Wissenschaftliches Arbeiten",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "D",
+        "fachsemester": 2
+      },
+      {
+        "kategorie": "Betriebswirtschaftslehre",
+        "modul": "Produktion & Logistik",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 3
+      },
+      {
+        "kategorie": "Betriebswirtschaftslehre",
+        "modul": "Kosten- und Leistungsrechnung",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 3
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "ERP-Systeme",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 3
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Datenbanksysteme",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 3
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Software Engineering",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 3
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Internet und verteilte Systeme",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 3
+      }
+    ],
+    "summe_ects_sws": {
+      "semester_1": "30/24",
+      "semester_2": "30/24",
+      "semester_3": "30/24"
+    }
+  },
+  "hauptstudium": {
+    "semester": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "module": [
+      {
+        "kategorie": "Betriebswirtschaftslehre",
+        "modul": "Bilanzrecht & Reporting",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 4
+      },
+      {
+        "kategorie": "Praxis",
+        "modul": "Verpflichtendes Praktisches Studiensemester",
+        "ects_sws": "30/0",
+        "pruefung": "PF",
+        "fachsemester": 5
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Grundlagen des Digital Business",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Serviceorientiertes Cloud Computing",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Informatik",
+        "modul": "Software Engineering Praktikum",
+        "lehrform": "P",
+        "ects_sws": "5/4",
+        "pruefung": "PF",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Professional English",
+        "lehrform": "S",
+        "ects_sws": "5/4",
+        "pruefung": "PF",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Präsentation und Medienkompetenz",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "PF",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Betriebswirtschaftslehre",
+        "modul": "Investitionsplanung und BWL-Planspiel",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90 oder PF",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Projektmanagement",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Wahlmodul",
+        "modul": "Wahlfach",
+        "ects_sws": "5/4",
+        "pruefung": "§37(3)",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Soziale Interaktion & Mitarbeiterführung",
+        "lehrform": "V+Ü",
+        "ects_sws": "5/4",
+        "pruefung": "K90",
+        "fachsemester": 6
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Wahlpflichtbereich Digital Business Technology",
+        "ects_sws": "10/8",
+        "pruefung": "§37(3)",
+        "fachsemester": 7
+      },
+      {
+        "kategorie": "Wirtschaftsinformatik",
+        "modul": "Projektseminar Wirtschaftsinformatik",
+        "lehrform": "S",
+        "ects_sws": "5/4",
+        "pruefung": "D",
+        "fachsemester": 7
+      },
+      {
+        "kategorie": "Schlüsselkompetenz",
+        "modul": "Begleitseminar Bachelorarbeit",
+        "lehrform": "S",
+        "ects_sws": "3/2",
+        "pruefung": "D",
+        "fachsemester": 7
+      },
+      {
+        "kategorie": "Abschluss",
+        "modul": "Bachelorarbeit (inkl. Kolloquium)",
+        "lehrform": "B",
+        "ects": 12,
+        "pruefung": "BA",
+        "fachsemester": 7
+      }
+    ],
+    "summe_ects_sws": {
+      "semester_4": "30/24",
+      "semester_5": "30/0",
+      "semester_6": "30/24",
+      "semester_7": "30/14"
+    }
+  }
+}

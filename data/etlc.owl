@@ -1,0 +1,418 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/thomasbayer/ontologies/etlc/"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc/">
+     <Prefix name="" IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#DatabaseTable"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ELT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ETL"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Extraction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#File"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#First"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Last"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Loading"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#LocalFile"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Process"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Transformation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#assigned_datasource"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#belongs_to"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#extracts_from"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_extraction"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_loading"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_predecessor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_successor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_transform"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_workstep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#loads_to"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#filename"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#process_has_description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_index"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#athena_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#etl_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w2_load_redshift"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w_isolated"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#DatabaseTable"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ELT"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Process"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ETL"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Process"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Extraction"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#File"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#First"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Last"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Loading"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#LocalFile"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Transformation"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#DatabaseTable"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#File"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#DatabaseTable"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#LocalFile"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ELT"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ETL"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Extraction"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Loading"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Extraction"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Transformation"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#File"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#LocalFile"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Loading"/>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Transformation"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#DatabaseTable"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#athena_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#athena_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#File"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Datasource"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#File"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ETL"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#etl_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Process"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#etl_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Extraction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Last"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Loading"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Last"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Transformation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Loading"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w2_load_redshift"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w2_load_redshift"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#Workstep"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w_isolated"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_workstep"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#etl_1"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#assigned_datasource"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#belongs_to"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#etl_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#extracts_from"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_successor"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#assigned_datasource"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#athena_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_predecessor"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#loads_to"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#athena_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_predecessor"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_successor"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#filename"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_1"/>
+        <Literal>bucket1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#filename"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#bucket_2"/>
+        <Literal>bucket2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#process_has_description"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#etl_1"/>
+        <Literal>Extract Sales from S3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_description"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+        <Literal>Extract sales-data from S3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_index"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_extract"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_index"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_load"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_description"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+        <Literal>Transform to SAP-format</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#ws_has_index"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#w1_transform_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#extracts_from"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#assigned_datasource"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_extraction"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_extraction"/>
+        <ObjectInverseOf>
+            <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#belongs_to"/>
+        </ObjectInverseOf>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_loading"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_loading"/>
+        <ObjectInverseOf>
+            <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#belongs_to"/>
+        </ObjectInverseOf>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_transform"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_workstep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_transform"/>
+        <ObjectInverseOf>
+            <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#belongs_to"/>
+        </ObjectInverseOf>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#loads_to"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#assigned_datasource"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#belongs_to"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_workstep"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_predecessor"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/thomasbayer/ontologies/etlc#has_successor"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </InverseObjectProperties>
+    <SymmetricObjectProperty>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </TransitiveObjectProperty>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+

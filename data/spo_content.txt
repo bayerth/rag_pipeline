@@ -1,0 +1,167 @@
+1  |  177
+Studien- und Prüfungsordnung
+für die Bachelorstudiengänge der
+Hochschule Ravensburg-Weingarten (RWU)
+vom 26. Juni 2025
+Aufgrund von § 8 Absatz 5 in Verbindung mit § 30 Absatz 1 und § 32 des Gesetzes über die Hochschulen in
+Baden-Württemberg (Landeshochschulgesetz – LHG) vom 1. Januar 2005 (GBl. S. 1 ff) in der geltenden Fassung
+hat der Senat der Hochschule Ravensburg-Weingarten gemäß § 19 Absatz 1 Ziff. 9 LHG am 26. Juni 2025
+folgende Änderungen der Studien- und Prüfungsordnung beschlossen. Gemäß § 32 Absatz 3 Satz 1 LHG hat der
+Rektor der Studien- und Prüfungsordnung zugestimmt.
+
+
+
+2  |  177
+Inhaltsverzeichnis
+A. Allgemeiner Teil ....................................................................................................................................................4
+§ 1
+Geltungsbereich und Gliederung ...................................................................................................................................4
+§ 2
+Ziel des Studiums, Zweck der Prüfung, Akademischer Grad ........................................................................................4
+§ 3
+Regelstudienzeit, Aufbau des Studiums ........................................................................................................................ 6
+§ 4
+Vorpraktikum .................................................................................................................................................................. 7
+§ 5
+Verpﬂichtendes Praktisches Studiensemester .............................................................................................................8
+§ 6
+Art und Aufbau der Prüfung ........................................................................................................................................... 9
+§ 7
+Umfang der Prüfung, Zwischenprüfung, Fristen für die Erbringung von  Leistungen im Studienverlauf .................. 10
+§ 8
+Wiederholbarkeit von Prüfungen .................................................................................................................................. 11
+§ 9
+Form der Prüfungsleistungen, elektronische Prüfungen ............................................................................................. 11
+§ 10
+Mündliche Prüfungsleistungen .................................................................................................................................... 12
+§ 11
+Semesterbegleitende Prüfungen................................................................................................................................. 13
+§ 12
+Bachelorarbeit .............................................................................................................................................................. 13
+§ 13
+Bewertung von Prüfungen, nicht fristgerecht erbrachte Prüfungen .......................................................................... 14
+§ 14
+Täuschung, Ordnungsverstoß ...................................................................................................................................... 16
+§ 15
+Bestehen von Prüfungen .............................................................................................................................................. 17
+§ 16
+Endgültiges Nichtbestehen der Bachelorprüfung ....................................................................................................... 17
+§ 17
+Anrechnung von Studienzeiten, Studienleistungen und Prüfungsleistungen ............................................................ 17
+§ 17 a  Anerkennung von außerhochschulisch erworbenen Kompetenzen ........................................................................... 18
+§ 18
+Prüfungsausschuss ...................................................................................................................................................... 18
+§ 19
+Prüferinnen/Prüfer ....................................................................................................................................................... 19
+§ 20
+Zuständigkeiten ............................................................................................................................................................ 19
+§ 21
+Bereitstellung des Lehrangebots ................................................................................................................................. 21
+§ 22
+Organisation von Prüfungen ......................................................................................................................................... 21
+§ 23
+Zulassung zu Prüfungen............................................................................................................................................... 22
+§ 24
+Information über das Prüfungsergebnis ...................................................................................................................... 22
+§ 25
+Zeugnisse, Bachelorurkunde ....................................................................................................................................... 22
+§ 26
+Ungültigkeit der Bachelorprüfung ............................................................................................................................... 23
+§ 27
+Einsicht in die Prüfungsakten ...................................................................................................................................... 23
+§ 28
+Sonderregelungen für Studierende mit familiären Betreuungspﬂichten ................................................................... 24
+§ 29
+Besonderer Schutz während Schwangerschaft und Stillzeit ...................................................................................... 25
+§ 30
+Studierende mit Behinderung oder chronischer Erkrankung ..................................................................................... 26
+§ 31
+Sonderregelung für gewählte studentische Mitglieder in gesetzlich vorgesehenen Gremien oder satzungsmäßigen
+Organen der Hochschule oder des Studierendenwerkes und Verfassten Studierendenschaft ................................ 26
+B. Besonderer Teil................................................................................................................................................... 28
+§ 32
+Bachelorstudiengang Energie- und Umwelttechnik ................................................................................................... 28
+§ 33
+Bachelorstudiengang Betriebswirtschaftslehre und Management ............................................................................ 35
+
+3  |  177
+§ 34
+Bachelorstudiengang Maschinenbau ........................................................................................................................... 42
+§ 35
+Bachelorstudiengang Fahrzeugtechnik ....................................................................................................................... 56
+§ 36
+Bachelorstudiengang Elektrotechnik und Informationstechnik ................................................................................. 65
+§ 37
+Bachelorstudiengang Wirtschaftsinformatik ............................................................................................................... 73
+§ 38
+Bachelorstudiengang Angewandte Informatik ............................................................................................................ 78
+§ 39
+Bachelorstudiengang Wirtschaftsingenieurwesen (Technik-Management) ..............................................................84
+§ 40
+Bachelorstudiengang Soziale Arbeit ............................................................................................................................ 91
+§ 41
+Bachelorstudiengang Angewandte Psychologie ........................................................................................................ 101
+§ 42
+Bachelorstudiengang Fahrzeugtechnik PLUS Lehramt ............................................................................................. 107
+§ 43
+Bachelorstudiengang Informatik/Elektrotechnik PLUS Lehramt ............................................................................... 114
+§ 44
+Bachelorstudiengang Gesundheitsökonomie ............................................................................................................. 118
+§ 45
+Bachelorstudiengang Wirtschaftsinformatik PLUS Lehramt .................................................................................... 125
+§ 46
+Bachelorstudiengang Pﬂege ....................................................................................................................................... 131
+§ 47
+Bachelorstudiengang Physikalische Technik ............................................................................................................ 139
+§ 48
+Bachelorstudiengang Elektromobilität und regenerative Energien.......................................................................... 144
+§ 49
+Bachelorstudiengang Mediendesign ......................................................................................................................... 152
+§ 50
+Bachelorstudiengang Internet und Online-Marketing ............................................................................................... 157
+§ 51
+Bachelorstudiengang Wirtschaftspsychologie .......................................................................................................... 162
+§ 52
+Bachelorstudiengang Mechatronics .......................................................................................................................... 169
+C. Schlussbestimmungen ....................................................................................................................................... 177
+§ 53
+In-Kraft-Treten ............................................................................................................................................................ 177
+
+4  |  177
+Bachelor Studien- und Prüfungsordnung
+Fassung vom 26. Juni 2025
+A. Allgemeiner Teil
+A. Allgemeiner Teil
+§ 1
+Geltungsbereich und Gliederung
+(1)
+Diese Studien- und Prüfungsordnung gilt für die Bachelorstudiengänge
+1. Energie- und Umwelttechnik
+2. Betriebswirtschaftslehre und Management
+3. Maschinenbau
+4. Fahrzeugtechnik
+5. Elektrotechnik und Informationstechnik
+6. Wirtschaftsinformatik
+7. Angewandte Informatik
+8. Wirtschaftsingenieurwesen (Technik-Management)
+9. Soziale Arbeit
+10. Angewandte Psychologie
+11. Fahrzeugtechnik PLUS Lehramt
+12. Informatik/Elektrotechnik PLUS Lehramt
+13. Gesundheitsökonomie
+14. Wirtschaftsinformatik PLUS Lehramt
+15. Pﬂege
+16. Physikalische Technik
+17. Elektromobilität und regenerative Energien
+18. Mediendesign
+19. Internet und Online-Marketing
+20. Wirtschaftspsychologie
+21. Mechatronics
+§ 2
+Ziel des Studiums, Zweck der Prüfung, Akademischer Grad
+(1)
+Im Rahmen des Bachelorstudiengangs sollen die Studierenden Kompetenzen und Fähigkeiten
+entsprechend der Stufe 1 des Deutschen Qualiﬁkationsrahmen für Hochschulabschlüsse erlangen, die
+sie befähigen eine qualiﬁzierte Beschäftigung aufzunehmen, ihre Persönlichkeit weiter zu entwickeln
+und wissenschaftlich zu arbeiten.
+(2)

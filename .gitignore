@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.env
+notebooks/n
+src/local_tools
+src/tmp
+src/temp
+src/deprecated
+# Virtual environments
+.venv*
+/notebooks/dev/
+/notebooks/

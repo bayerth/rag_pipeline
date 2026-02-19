@@ -1,0 +1,46 @@
+[
+  { "id": 1, "level": "leicht", "source": "ASPO", "question": "Wie oft darf eine nicht bestandene Prüfung laut SPO wiederholt werden?" },
+  { "id": 2, "level": "leicht", "source": "ASPO", "question": "Bis wann muss man sich zur Prüfung anmelden?" },
+  { "id": 3, "level": "leicht", "source": "ASPO", "question": "Welche Note muss mindestens erreicht werden, damit eine Prüfung als bestanden gilt?" },
+  { "id": 4, "level": "leicht", "source": "ASPO", "question": "Wie lautet die Regelung für den Rücktritt von Prüfungen?" },
+  { "id": 5, "level": "leicht", "source": "ASPO", "question": "Welche Sprache ist in der Regel für die Prüfungen vorgesehen?" },
+
+  { "id": 6, "level": "leicht", "source": "SPO WI", "question": "Welche Regelung gilt für das Bestehen von Modulprüfungen?" },
+  { "id": 7, "level": "leicht", "source": "SPO WI", "question": "Welche Regelung gilt, wenn eine Prüfungsleistung endgültig nicht bestanden wird?" },
+  { "id": 8, "level": "leicht", "source": "SPO WI", "question": "Welche Prüfungen müssen bereits in den ersten beiden Semestern absolviert werden?" },
+
+  { "id": 9, "level": "leicht", "source": "Modulhandbuch", "question": "In welchem Semester wird das Modul Einführung in die Wirtschaftswissenschaften angeboten?" },
+  { "id": 10, "level": "leicht", "source": "Modulhandbuch", "question": "Welche Wahlpflichtmodule gibt es im Bereich Data Science?" },
+  { "id": 11, "level": "leicht", "source": "Modulhandbuch", "question": "Welches Modul behandelt das Thema Digital Finance?" },
+  { "id": 12, "level": "leicht", "source": "Modulhandbuch", "question": "Welche Inhalte werden im Modul Internet der Dinge vermittelt?" },
+
+  { "id": 13, "level": "mittel", "source": "ASPO", "question": "Welche Konsequenzen ergeben sich, wenn eine Prüfung nicht fristgerecht angemeldet wird?" },
+  { "id": 14, "level": "mittel", "source": "ASPO", "question": "Was passiert, wenn ein Student aus Krankheitsgründen nicht an einer Prüfung teilnehmen kann?" },
+  { "id": 15, "level": "mittel", "source": "ASPO", "question": "Welche Regelung gilt, wenn eine Modulprüfung aus mehreren Teilprüfungen besteht?" },
+  { "id": 16, "level": "mittel", "source": "ASPO", "question": "Wie unterscheiden sich die Prüfungsfristen für Pflicht- und Wahlpflichtmodule?" },
+
+  { "id": 17, "level": "mittel", "source": "SPO WI", "question": "Welche Module sind im 5. Semester verpflichtend?" },
+  { "id": 18, "level": "mittel", "source": "SPO WI", "question": "Welche Unterschiede bestehen zwischen Pflicht- und Wahlpflichtmodulen?" },
+  { "id": 19, "level": "mittel", "source": "SPO WI", "question": "Welche Bedeutung hat das Praxissemester für den Studienverlauf?" },
+
+  { "id": 20, "level": "mittel", "source": "Modulhandbuch", "question": "Welche Voraussetzungen müssen für das Modul Data Mining & Big Data erfüllt sein?" },
+  { "id": 21, "level": "mittel", "source": "Modulhandbuch", "question": "Welche Wahlpflichtmodule kombinieren Themen aus Supply Chain Management und IT?" },
+  { "id": 22, "level": "mittel", "source": "Modulhandbuch", "question": "Welche Module enthalten einen praktischen Anteil (z. B. Praktikum)?" },
+  { "id": 23, "level": "mittel", "source": "Modulhandbuch", "question": "Welche Kompetenzen sollen Studierende im Modul Implementierung von Geschäftsprozessen erwerben?" },
+  { "id": 24, "level": "mittel", "source": "Modulhandbuch", "question": "Welche Rolle spielt das Modulhandbuch im Vergleich zur Studien- und Prüfungsordnung?" },
+
+  { "id": 25, "level": "schwer", "source": "ASPO", "question": "Ein Student fällt zum dritten Mal durch eine Pflichtprüfung im 3. Semester. Welche Konsequenzen ergeben sich?" },
+  { "id": 26, "level": "schwer", "source": "ASPO", "question": "Welche Konsequenzen ergeben sich, wenn Studierende gegen die Fristenregelungen in der SPO verstoßen?" },
+  { "id": 27, "level": "schwer", "source": "ASPO", "question": "Welche Unterschiede ergeben sich bei den Wiederholungsregelungen für Pflicht- und Wahlpflichtmodule?" },
+  { "id": 28, "level": "schwer", "source": "ASPO", "question": "Welche rechtlichen Folgen ergeben sich, wenn eine Prüfungsunterschrift nicht ordnungsgemäß eingereicht wird?" },
+  { "id": 29, "level": "schwer", "source": "ASPO", "question": "Eine Studentin plant ein Auslandssemester und fragt, wie die Anrechnung von dort erbrachten Prüfungsleistungen geregelt ist. Welche Informationen enthält dazu die SPO?" },
+
+  { "id": 30, "level": "schwer", "source": "SPO WI", "question": "Ein Student möchte sich für das Modul Implementierung von Geschäftsprozessen in betrieblichen Informationssystemen anmelden, hat aber ein wichtiges Grundlagenmodul nicht bestanden. Was ist zu beachten?" },
+  { "id": 31, "level": "schwer", "source": "SPO WI", "question": "Welche Folgen ergeben sich, wenn die Bachelorarbeit nicht innerhalb der vorgegebenen Frist eingereicht wird?" },
+  { "id": 32, "level": "schwer", "source": "SPO WI", "question": "Wie werden Fehlversuche aus Wahlpflichtmodulen im Studienfortschritt berücksichtigt?" },
+
+  { "id": 33, "level": "schwer", "source": "Modulhandbuch", "question": "Eine Studentin hat ein Wahlpflichtmodul im Bereich Data Science nicht bestanden. Welche Optionen stehen ihr offen?" },
+  { "id": 34, "level": "schwer", "source": "Modulhandbuch", "question": "Wenn ein Modul sowohl eine Klausur als auch eine Projektarbeit umfasst: Welche Bedingungen müssen erfüllt sein, um das Modul zu bestehen?" },
+  { "id": 35, "level": "schwer", "source": "Modulhandbuch", "question": "Ein Student möchte im 6. Semester ein Modul aus dem Wahlpflichtbereich Internet der Dinge belegen. Welche Schritte sind hierfür erforderlich?" },
+  { "id": 36, "level": "schwer", "source": "Modulhandbuch", "question": "Welche Kombination von Modulen eignet sich, wenn ein Student eine Vertiefung in IT-gestütztem Supply Chain Management anstrebt?" }
+]

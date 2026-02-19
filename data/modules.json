@@ -1,0 +1,300 @@
+[
+  {
+    "modulnummer": "01",
+    "modultitel": "Einführung in die Wirtschaftswissenschaften",
+    "vorlesungen": [
+      "Einführung in die Wirtschaftswissenschaften"
+    ],
+    "beschreibung": "• Grundlagen der Wirtschaftswissenschaften\n• Grundzüge der Unternehmensführung\n• Unternehmensziele\n• Grundzüge der Produktions-, Kosten- und Preistheorie\n• Planung und Entscheidung\n• Information und Informationsmanagement\n• Organisation\n• Nachhaltigkeit im Unternehmen"
+  },
+  {
+    "modulnummer": "02",
+    "modultitel": "Einführung in Wirtschaftsinformatik",
+    "vorlesungen": [
+      "Einführung in die Wirtschaftsinformatik"
+    ],
+    "beschreibung": "* Einführung in die Wirtschaftsinformatik\n* Geschäftsprozesse, Prozessgedanke, Prozessorientierung\n* Das IS des Unternehmens\n* Betriebliche Anwendungssysteme\n* Typen von Anwendungssoftware\n* Informationsmanagement\n* Grundlagen des E-Business\n* E-Procurement, E-Shop, E-Marketplace, E-Community, E-Company\n* Grundlagen der digitalen Transformation"
+  },
+  {
+    "modulnummer": "03",
+    "modultitel": "Webtechniken",
+    "vorlesungen": [
+      "Webtechniken"
+    ],
+    "beschreibung": "Das Modul vermittelt die technischen Grundlagen der Gestaltung von Webangeboten.\n- Einführung in HTML\n- Einführung in CSS\n- Einführung in das Programmieren mit JavaScript\n- Werkzeuge für Webgestaltung -- insbesondere Editoren, Browser und ihre Unterschiede, Entwicklungswerkzeuge im Webbrowser,\nPrüfprogramme"
+  },
+  {
+    "modulnummer": "04",
+    "modultitel": "Programmieren I",
+    "vorlesungen": [
+      "Programmieren I"
+    ],
+    "beschreibung": "• Variablen, Datatypen und Speicherverwaltung\n• Kontrollstrukturen (Verzweigung, Schleifen und Unterprogramme)\n• Algorithmen\n• Programmierstil\n• Strukturierte Datentypen"
+  },
+  {
+    "modulnummer": "05",
+    "modultitel": "Programmieren I Praktikum",
+    "vorlesungen": [
+      "Programmieren I Praktikum"
+    ],
+    "beschreibung": "• Variablen, Datatypen und Speicherverwaltung\n• Kontrollstrukturen (Verzweigung, Schleifen und Unterprogramme)\n• Algorithmen\n• Programmierstil\n• Strukturierte Datentypen"
+  },
+  {
+    "modulnummer": "07",
+    "modultitel": "Marketing",
+    "vorlesungen": [
+      "Marketing"
+    ],
+    "beschreibung": "Die betriebliche Funktion Marketing hat die Kernaufgabe der Vermarktung von Produkten und Dienstleistungen. Diese Kernaufgabe hat sich in den vergangenen Jahrzehnten immer mehr zu einem ganzheitlichen Konzept der marktorientierten Unternehmensführung unter besonderer Berücksichtigung der Kundenbedürfnisse hin entwickelt. Ebenso werden sich wandelnde Bedürfnisse und Ziele von Gesellschaft (z.B. im Sinne des fortschreitenden Postmaterialismus) thematisiert. Letztlich wird geschaut, wie negative Effekte auf die Umwelt im Sinne einer nachhaltigen Zieldefinition im Marketing berücksichtigt bzw. abgemildert werden können.\nInhalte des Moduls:\nGrundlegende Begriffe & Konzepte des Marketings\nGrundlagen des Nachfragerverhaltens\nStrategische Marketingplanung\nProdukt- und Programmpolitik\nPreispolitik\nDistributionspolitik\nKommunikationspolitik\nMarketingcontrolling"
+  },
+  {
+    "modulnummer": "08",
+    "modultitel": "Geschäftsprozesse",
+    "vorlesungen": [
+      "Geschäftsprozesse"
+    ],
+    "beschreibung": "• Prozesse und Prozesseigenschaften\n• Funktions- und Prozessorientierung in Unternehmen\n• Prozessmanagement\n• Phasen des Business Process Lifecycles\n• Prozessmodellierung mit EPKs und BPMN\n• Grundsätze ordnungsgemäßer Modellierung und deren Einfluss auf die Qualität von Prozessmodellen\n• Prozessimplementierung und -ausführung\n• Prozessmonitoring\n• Prozessoptimierung\n• Trends im Prozessmanagement"
+  },
+  {
+    "modulnummer": "09",
+    "modultitel": "Programmieren II",
+    "vorlesungen": [
+      "Programmieren II"
+    ],
+    "beschreibung": "Das Modul vermittelt die Analyse von Algorithmen, grundlegende Algorithmen und Datenstrukturen und gibt einen Ausblick auf Anwendungen und Semantische Technologien\nEine Einführung in die Graphentheorie und den Entwurf von endlichen Automaten dient als Grundlage für das Verständnis komplexer Datenstrukturen und das Softwareengineering."
+  },
+  {
+    "modulnummer": "10",
+    "modultitel": "Programmieren II Praktikum",
+    "vorlesungen": [
+      "Programmieren II Praktikum"
+    ],
+    "beschreibung": "Das Modul vertieft die Kenntnisse in objektorientierter Modellierung und Programmierung anhand einer moderner, objektorientierter Programmiersprache."
+  },
+  {
+    "modulnummer": "12",
+    "modultitel": "Wissenschaftliches Arbeiten",
+    "vorlesungen": [
+      "Wissenschaftliches Arbeiten"
+    ],
+    "beschreibung": "• Grundlagen des wissenschaftlichen Arbeitens\n• Phasen des wissenschaftlichen Arbeitens\n• Wichtige Faktoren des wissenschaftlichen Arbeitens\n• Techniken des wissenschaftlichen Arbeitens\n• Informationsbeschaffung\n• Techniken der Informationsbeschaffung\n• Informationsressourcen\n• Wissensmanagement\n• Problemlösungs- und Kreativitätstechniken\n• Gestaltung, Organisation und Durchführung von Workshops und Meetings\n• Kommunikation und Störungen in Workshops\n• Kreativ-intuitive Techniken\n• Systematisch-logische Techniken"
+  },
+  {
+    "modulnummer": "13",
+    "modultitel": "Produktion und Logistik",
+    "vorlesungen": [
+      "Materialwirtschaft und Logistik",
+      "Produktionsplanungs- und -steuerungssysteme"
+    ],
+    "beschreibung": "• Bedeutung und Instrumente der Materialwirtschaft\n• Planung des Materialbedarfs und der Lagerdisposition\n• Strategische Beschaffungslogistik\n• Planung der Distributionslogistik\n• Einführung in die Produktionsplanung und -steuerung\n• Grundlagen der Planung und Entscheidung\n• Strategische Entscheidungen der Produktionsplanung\n• Klassische Produktionsplanung und -steuerung (z.B. MRP)\n• Moderne Produktionsplanungs- und steuerungsprinzipien (z.B. Lean Production, Kanban)"
+  },
+  {
+    "modulnummer": "14",
+    "modultitel": "Kosten- und Leistungsrechnung",
+    "vorlesungen": [
+      "Kosten- und Leistungsrechnung"
+    ],
+    "beschreibung": "Für den wirtschaftlichen Erfolg unternehmerischer Entscheidungen ist die Analyse und das Management von Kosten und Erlösen von besonderer Bedeutung. Die Studierenden werden durch dieses Modul einerseits in die Lage versetzt, grundlegende Verfahren der Kosten- und Leistungsrechnung auf reale Problemstellungen anzuwenden. Andererseits können die Studierenden das Einsatzspektrum und die Grenzen dieser Verfahren einschätzen. Besonderer Fokus liegt hierbei auf einer entscheidungsorientierten Herangehensweise. Inhalt:\n- Grundbegriffe der Kosten- und Leistungsrechnung\n- Kalkulation\n- Kostenartenrechnung\n- Kostenstellenrechnung\n- Kostenträgerrechnung\n- Entscheidungsunterstützung durch die Kosten- und Leistungsrechnung"
+  },
+  {
+    "modulnummer": "15",
+    "modultitel": "ERP-Systeme",
+    "vorlesungen": [
+      "ERP-Systeme"
+    ],
+    "beschreibung": "• Definition und Einordnung integrierter Standardsoftware\n• Architektur moderner ERP-Systeme\n• Eigenschaften von EPR-Systemen\n• Durchführung von EPR-Projekten\n• Installation und Betrieb von EPR-Systemen\n• ERP Fallstudien (SAP)"
+  },
+  {
+    "modulnummer": "16",
+    "modultitel": "Datenbanksysteme",
+    "vorlesungen": [
+      "Datenbanksysteme",
+      "Datenbanksysteme Praktikum"
+    ],
+    "beschreibung": "• Datenmodellierung\n• ER-Modell\n• Relationales Modell\n• Schlüsselkonzepte\n• SQL DDL\n• SQL DML\n• SQL DRL inklusive Joins, Aggregatfunktionen und Gruppierungen\n• Indexe\n• Transaktionen\n• JDBC"
+  },
+  {
+    "modulnummer": "17",
+    "modultitel": "Software Engineering",
+    "vorlesungen": [
+      "Software Engineering"
+    ],
+    "beschreibung": "Das Modul Software Engineering befasst sich mit Prinzipien, Methoden und Werkzeugen zur Entwicklung großer Softwaresysteme. Entlang der zentralen Tätigkeiten zur Entwicklung und zum Management von Softwaresystemen sollen die Teilnehmer diese Prinzipien, Methoden und Werkzeuge kennen, verstehen und anwenden können. Inhaltliche Schwerpunkte sind zum einen Softwareprozessmodelle, Anforderungsmanagement mit Schätzen, Design und Architektur, Implementierung und Qualitätssicherung ergänzt um eine Betrachtung zu Softwarequalität allgemein. Unter den Vorgehensmodellen bzw. -methoden liegt der Schwerpunkt liegt auf agilen Vorgehensmodellen bzw. -methoden."
+  },
+  {
+    "modulnummer": "18",
+    "modultitel": "Internet und verteilte Systeme",
+    "vorlesungen": [
+      "Internet und verteilte Systeme"
+    ],
+    "beschreibung": "• Netzwerktechnikgrundlagen: LAN, Ethernet, WLAN\n• Internetprotokolle: IP, TCP, UDP\n• Domain Name Service\n• Netzwerkprogrammierung\n• Webtechnologien: HTTP, Cookies, Content Distribution Networks\n• Netzwerksicherheit: Verschlüsselung, Zertifikate, SSL\n• Webservices: SOAP und REST\n• MOM Middleware\n• Parallelverarbeitung: Threads / Prozesse, Synchronisation, Race Condition\n• Skalierbarkeit\n• Cloud Computing"
+  },
+  {
+    "modulnummer": "19",
+    "modultitel": "Bilanzrecht & Reporting",
+    "vorlesungen": [
+      "Bilanzrecht & Reporting"
+    ],
+    "beschreibung": "Jedes Unternehmen hat gesetzliche Rechnungslegungspflichten nach Handels- und Steuerrecht zu erfüllen. Bei einer engen Verknüpfung von Handelsrecht und steuerlicher Gewinnermittlung gilt es den Informationsbedürfnissen der Eigenkapital- und der Fremdkapitalgeber gerecht zu werden. Maßgeblich ist ein aussagefähiges Reporting, das den Publizitätspflichten entspricht. Dabei bestehen umfangreiche bilanzpolitische Spielräume, rechtsformspezifische Besonderheiten und nationale bzw. internationale Rechnungslegungsvorschriften.\nInhalte des Moduls:\n-Grundlagen des Bilanzrechts\n-Jahresabschluss nach Handels- und Steuerrecht\n-Vergleich zwischen HGB- Rechnungslegung und internationaler Rechnungslegung nach IAS/IFRS\n-Grundlagen der Bilanzpolitik und der Jahresabschlussanalyse"
+  },
+  {
+    "modulnummer": "20",
+    "modultitel": "Grundlagen des Digital Business",
+    "vorlesungen": [
+      "Grundlagen des Digital Business"
+    ],
+    "beschreibung": "In diesem Modul werden die grundlegenden Konzepte und Methoden des Digital Business vorgestellt.\nInhalte:\n• Digitale Geschäftsmodelle\n• Digitale Wertschöpfung\n• Digitale Plattformen\n• Digitale Produkte und Services\n• Grundlagen des digitalen Marketings\n• Grundlagen digitaler Ökosysteme\n• Geschäftsmodellevaluation\n• Rechtliche Rahmenbedingungen digitaler Geschäftsmodelle"
+  },
+  {
+    "modulnummer": "21",
+    "modultitel": "Serviceorientiertes Cloud Computing",
+    "vorlesungen": [
+      "Serviceorientiertes Cloud Computing"
+    ],
+    "beschreibung": "Das Modul vermittelt die Grundlagen des Cloud Computing und serviceorientierter Architekturen. Inhaltliche Schwerpunkte sind insbesondere:\n• Grundlagen und Konzepte des Cloud Computing\n• Cloud Service Modelle (IaaS, PaaS, SaaS)\n• Virtualisierung und Containerisierung\n• Serviceorientierte Architekturen und Microservices\n• Entwurf und Betrieb cloudbasierter Anwendungen\n• Deployment- und Betriebsmodelle (Public/Private/Hybrid)\n• Skalierbarkeit, Verfügbarkeit und Resilienz\n• Cloud Security und Datenschutz"
+  },
+  {
+    "modulnummer": "22",
+    "modultitel": "Software Engineering Praktikum",
+    "vorlesungen": [
+      "Software Engineering Praktikum"
+    ],
+    "beschreibung": "Das Praktikum vertieft die im Modul Software Engineering erlernten Konzepte durch praktische Anwendung. Inhalte sind u.a.:\n• Requirements Engineering (klassisch/agil)\n• Entwurf und Architektur (z.B. Komponenten, Schnittstellen)\n• Implementierung in Teamarbeit\n• Versionsverwaltung und Buildmanagement\n• Testen und Qualitätssicherung\n• Dokumentation und Präsentation der Ergebnisse"
+  },
+  {
+    "modulnummer": "23",
+    "modultitel": "Präsentation und Medienkompetenz",
+    "vorlesungen": [
+      "Präsentation und Medienkompetenz"
+    ],
+    "beschreibung": "Das Modul vermittelt Kompetenzen zur zielgruppengerechten Aufbereitung und Präsentation von Inhalten sowie zur reflektierten Nutzung von Medien. Inhalte sind u.a.:\n• Grundlagen der Präsentationstechnik\n• Strukturierung und Visualisierung von Inhalten\n• Rhetorik, Körpersprache und Stimme\n• Mediengestaltung und -einsatz\n• Umgang mit digitalen Präsentationsmedien\n• Feedback und Moderation"
+  },
+  {
+    "modulnummer": "24",
+    "modultitel": "Investitionsplanung und BWL-Planspiel",
+    "vorlesungen": [
+      "Investitionsplanung und BWL-Planspiel"
+    ],
+    "beschreibung": "Das Modul behandelt Grundlagen der Investitionsplanung und betriebswirtschaftlichen Entscheidungsfindung und wendet diese im Rahmen eines Planspiels an. Inhalte u.a.:\n• Investitionsrechenverfahren (statisch/dynamisch)\n• Finanzierung und Kapitalbedarf\n• Unternehmensplanung und Kennzahlen\n• Entscheidungsunterstützung\n• Unternehmensführung im Planspiel (Strategie, Produktion, Marketing, Finanzen)\n• Auswertung und Reflexion der Planspielergebnisse"
+  },
+  {
+    "modulnummer": "25",
+    "modultitel": "Projektmanagement",
+    "vorlesungen": [
+      "Projektmanagement"
+    ],
+    "beschreibung": "Das Modul vermittelt Grundlagen und Methoden des Projektmanagements. Inhalte u.a.:\n• Projektdefinition und -organisation\n• Projektplanung (Zeit, Kosten, Ressourcen)\n• Risiko- und Qualitätsmanagement\n• Stakeholder- und Kommunikationsmanagement\n• Agile und klassische Vorgehensmodelle\n• Projektcontrolling und -abschluss\n• Tools und Techniken im Projektmanagement"
+  },
+  {
+    "modulnummer": "26",
+    "modultitel": "Wahlfach",
+    "vorlesungen": [
+      "Wahlfach"
+    ],
+    "beschreibung": "Inhalt des Moduls ist abhängig vom gewählten Wahlfach (angebotene Wahlfächer variieren)."
+  },
+  {
+    "modulnummer": "27",
+    "modultitel": "Soziale Interaktion und Mitarbeiterführung",
+    "vorlesungen": [
+      "Soziale Interaktion und Mitarbeiterführung"
+    ],
+    "beschreibung": "Das Modul vermittelt Grundlagen sozialer Interaktion sowie Führungs- und Zusammenarbeitstechniken. Inhalte u.a.:\n• Kommunikation und Gesprächsführung\n• Gruppenprozesse und Teamarbeit\n• Motivation und Konfliktmanagement\n• Führungsstile und -instrumente\n• Mitarbeitergespräche und Feedback\n• Moderation und Entscheidungsprozesse"
+  },
+  {
+    "modulnummer": "28",
+    "modultitel": "Wahlpflichtbereich Digital Business Technology",
+    "vorlesungen": [
+      "Wahlpflichtbereich Digital Business Technology"
+    ],
+    "beschreibung": "Der Wahlpflichtbereich umfasst verschiedene vertiefende Module aus dem Themenfeld Digital Business Technology (Inhalte abhängig von der konkreten Wahl)."
+  },
+  {
+    "modulnummer": "29",
+    "modultitel": "Wahlpflichtmodul: Business Intelligence - Praktische Umsetzung einer BI-Architektur",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Business Intelligence - Praktische Umsetzung einer BI-Architektur"
+    ],
+    "beschreibung": "Das Modul vermittelt Konzepte und praktische Umsetzung einer Business-Intelligence-Architektur. Inhalte u.a.:\n• BI-Grundlagen, Kennzahlen und Reporting\n• Datenintegration (ETL/ELT)\n• Data Warehouse Modellierung\n• OLAP und analytische Auswertungen\n• Dashboards und Visual Analytics\n• Architektur- und Toolauswahl\n• Praktische Umsetzung anhand eines durchgängigen BI-Use-Cases"
+  },
+  {
+    "modulnummer": "30",
+    "modultitel": "Wahlpflichtmodul: Digital Finance",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Digital Finance"
+    ],
+    "beschreibung": "Das Modul behandelt digitale Entwicklungen im Finanzbereich. Inhalte u.a.:\n• Digitale Geschäftsmodelle in Finance\n• FinTechs und Plattformen\n• Automatisierung und Prozessdigitalisierung\n• Datengetriebene Finanzsteuerung\n• Blockchain, Kryptoassets und Smart Contracts (Überblick)\n• Regulatorik und Risiken\n• Anwendungsfälle und Fallstudien"
+  },
+  {
+    "modulnummer": "31",
+    "modultitel": "Wahlpflichtmodul: Supply Chain Management & Advanced Planning",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Supply Chain Management & Advanced Planning"
+    ],
+    "beschreibung": "Das Modul vertieft Supply-Chain-Konzepte und fortgeschrittene Planungsansätze. Inhalte u.a.:\n• Supply Chain Design und Steuerung\n• Koordination und Kollaboration in Netzwerken\n• Prognose- und Bestandsmanagement\n• Advanced Planning Systeme (APS)\n• Produktions- und Distributionsplanung\n• Performance Measurement und KPIs\n• Fallstudien/Tools zur Entscheidungsunterstützung"
+  },
+  {
+    "modulnummer": "32",
+    "modultitel": "Wahlpflichtmodul: Data Mining & Big Data",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Data Mining & Big Data"
+    ],
+    "beschreibung": "Das Modul vermittelt Grundlagen und Anwendungen von Data Mining und Big-Data-Technologien. Inhalte u.a.:\n• Datenaufbereitung und Feature Engineering\n• Überwachtes/Unüberwachtes Lernen (Überblick)\n• Klassifikation, Regression, Clustering\n• Assoziationsanalyse\n• Modellbewertung und Validierung\n• Big-Data-Architekturen und -Werkzeuge\n• Anwendungsfälle und praktische Übungen"
+  },
+  {
+    "modulnummer": "33",
+    "modultitel": "Wahlpflichtmodul: Anwendung und Technologie betrieblicher Informationssysteme",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Anwendung und Technologie betrieblicher Informationssysteme"
+    ],
+    "beschreibung": "Das Modul vertieft Anwendungsszenarien und technische Grundlagen betrieblicher Informationssysteme. Inhalte u.a.:\n• Architektur und Integration von Informationssystemen\n• Anwendungssystemklassen und Einsatzfelder\n• Daten- und Prozessintegration\n• Schnittstellen, Middleware und APIs\n• Sicherheits- und Berechtigungskonzepte\n• Fallstudien und praktische Anwendung"
+  },
+  {
+    "modulnummer": "34",
+    "modultitel": "Wahlpflichtmodul: Implementierung von Geschäftsprozessen in betrieblichen Informationssystemen",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Implementierung von Geschäftsprozessen in betrieblichen Informationssystemen"
+    ],
+    "beschreibung": "Das Modul behandelt die technische Umsetzung und Ausführung modellierter Geschäftsprozesse in Informationssystemen. Inhalte u.a.:\n• Prozessautomatisierung und Workflow-Systeme\n• BPMN/EPK-Überführung in ausführbare Modelle\n• Prozess-Engines und Orchestrierung\n• Integration mit Anwendungssystemen\n• Monitoring und Optimierung\n• Praktische Umsetzung an Beispielen/Tools"
+  },
+  {
+    "modulnummer": "35",
+    "modultitel": "Wahlpflichtmodul: Internet der Dinge + Praktikum",
+    "vorlesungen": [
+      "Wahlpflichtmodul: Internet der Dinge + Praktikum"
+    ],
+    "beschreibung": "Das Modul vermittelt Grundlagen des Internet der Dinge (IoT) und vertieft diese in einem Praktikum. Inhalte u.a.:\n• IoT-Architekturen und -Kommunikation\n• Sensorik/Aktorik und eingebettete Systeme\n• Protokolle und Datenübertragung\n• Edge/Cloud-Anbindung\n• Datenverarbeitung und Sicherheit\n• Praktische Implementierung von IoT-Anwendungen"
+  },
+  {
+    "modulnummer": "36",
+    "modultitel": "Projektseminar Wirtschaftsinformatik",
+    "vorlesungen": [
+      "Projektseminar Wirtschaftsinformatik"
+    ],
+    "beschreibung": "Im Projektseminar bearbeiten Studierende in Teams eine praxisnahe Problemstellung aus der Wirtschaftsinformatik. Inhalte u.a.:\n• Themenfindung und Projektdefinition\n• Methodisches Vorgehen und Projektplanung\n• Umsetzung/Prototyping\n• Dokumentation und wissenschaftliche Aufbereitung\n• Präsentation und Diskussion der Ergebnisse"
+  },
+  {
+    "modulnummer": "37",
+    "modultitel": "Begleitseminar Bachelorarbeit",
+    "vorlesungen": [
+      "Begleitseminar Bachelorarbeit"
+    ],
+    "beschreibung": "Das Begleitseminar unterstützt die Erstellung der Bachelorarbeit. Inhalte u.a.:\n• Themenabgrenzung und Forschungsfrage\n• Methodik und Vorgehensplanung\n• Literaturrecherche und -bewertung\n• Struktur und Schreibprozess\n• Zwischenpräsentationen/Feedback"
+  },
+  {
+    "modulnummer": "38",
+    "modultitel": "Bachelorarbeit (inkl. Kolloquium)",
+    "vorlesungen": [
+      "Bachelorarbeit (inkl. Kolloquium)"
+    ],
+    "beschreibung": "Selbstständige Bearbeitung einer wissenschaftlichen Aufgabenstellung (Bachelorarbeit) sowie Präsentation und Verteidigung im Kolloquium."
+  },
+  {
+    "modulnummer": "39",
+    "modultitel": "Professional English PE B2",
+    "vorlesungen": [
+      "Professional English PE B2"
+    ],
+    "beschreibung": "Das Modul dient der Weiterentwicklung berufsbezogener Englischkompetenzen auf dem Niveau B2. Inhalte u.a.:\n• Fach- und Business-Kommunikation\n• Präsentieren und Diskutieren\n• Schriftliche Kommunikation (E-Mails, Reports)\n• Wortschatz und Grammatik im beruflichen Kontext\n• Hör-/Leseverstehen und Interaktion"
+  }
+]

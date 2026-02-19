@@ -1,0 +1,20 @@
+{
+  "openai": {
+    "model_name": "gpt-4o-mini",
+    "api_key_name": "OPENAI_API_KEY",
+    "connector_class": "OpenAIClient",
+    "url": null
+  },
+  "local": {
+    "model_name": "qwen2.5-7b-instruct-1m",
+    "api_key_name": null,
+    "connector_class": "LMStudioClient",
+    "url": "http://localhost:1234"
+  },
+  "mac_studio": {
+    "model_name": "qwen2.5-7b-instruct-1m",
+    "api_key_name": "MAC_STUDIO_API_KEY",
+    "connector_class": "LMStudioClient",
+    "url": "http://192.168.178.95:1234"
+  }
+}

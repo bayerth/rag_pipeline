@@ -1,0 +1,300 @@
+[
+  {
+    "module_number": "01",
+    "module_title": "Introduction to Economics",
+    "lectures": [
+      "Introduction to Economics"
+    ],
+    "description": "• Basics of Economics\n• Fundamentals of Corporate Management\n• Corporate Objectives\n• Principles of Production, Cost, and Price Theory\n• Planning and Decision Making\n• Information and Information Management\n• Organization\n• Sustainability in the Company"
+  },
+  {
+    "module_number": "02",
+    "module_title": "Introduction to Business Informatics",
+    "lectures": [
+      "Introduction to Business Informatics"
+    ],
+    "description": "* Introduction to Business Informatics\n* Business Processes, Process Thinking, Process Orientation\n* The IS of the Company\n* Operational Application Systems\n* Types of Application Software\n* Information Management\n* Fundamentals of E-Business\n* E-Procurement, E-Shop, E-Marketplace, E-Community, E-Company\n* Fundamentals of Digital Transformation"
+  },
+  {
+    "module_number": "03",
+    "module_title": "Web Technologies",
+    "lectures": [
+      "Web Technologies"
+    ],
+    "description": "The module teaches the technical basics of designing web offerings.\n- Introduction to HTML\n- Introduction to CSS\n- Introduction to Programming with JavaScript\n- Tools for Web Design -- especially editors, browsers and their differences, development tools in the web browser,\nTesting programs"
+  },
+  {
+    "module_number": "04",
+    "module_title": "Programming I",
+    "lectures": [
+      "Programming I"
+    ],
+    "description": "• Variables, Data Types, and Memory Management\n• Control Structures (Branching, Loops, and Subprograms)\n• Algorithms\n• Programming Style\n• Structured Data Types"
+  },
+  {
+    "module_number": "05",
+    "module_title": "Programming I Lab",
+    "lectures": [
+      "Programming I Lab"
+    ],
+    "description": "• Variables, Data Types, and Memory Management\n• Control Structures (Branching, Loops, and Subprograms)\n• Algorithms\n• Programming Style\n• Structured Data Types"
+  },
+  {
+    "module_number": "07",
+    "module_title": "Marketing",
+    "lectures": [
+      "Marketing"
+    ],
+    "description": "The corporate function of marketing has the core task of marketing products and services. Over the past decades, this core task has increasingly developed into a holistic concept of market-oriented corporate management, with special consideration of customer needs. Changing needs and goals of society (e.g., in the sense of progressive post-materialism) are also addressed. Finally, it is examined how negative effects on the environment can be considered or mitigated in terms of a sustainable goal definition in marketing.\nModule contents:\nBasic terms & concepts of marketing\nFundamentals of buyer behavior\nStrategic marketing planning\nProduct and program policy\nPrice policy\nDistribution policy\nCommunication policy\nMarketing controlling"
+  },
+  {
+    "module_number": "08",
+    "module_title": "Business Processes",
+    "lectures": [
+      "Business Processes"
+    ],
+    "description": "• Processes and Process Properties\n• Functional and Process Orientation in Companies\n• Process Management\n• Phases of the Business Process Lifecycle\n• Process Modeling with EPCs and BPMN\n• Principles of Proper Modeling and their Influence on the Quality of Process Models\n• Process Implementation and Execution\n• Process Monitoring\n• Process Optimization\n• Trends in Process Management"
+  },
+  {
+    "module_number": "09",
+    "module_title": "Programming II",
+    "lectures": [
+      "Programming II"
+    ],
+    "description": "The module teaches the analysis of algorithms, basic algorithms, and data structures and gives an outlook on applications and Semantic Technologies.\nAn introduction to graph theory and the design of finite automata serves as the basis for understanding complex data structures and software engineering."
+  },
+  {
+    "module_number": "10",
+    "module_title": "Programming II Lab",
+    "lectures": [
+      "Programming II Lab"
+    ],
+    "description": "The module deepens the knowledge in object-oriented modeling and programming using a modern, object-oriented programming language."
+  },
+  {
+    "module_number": "12",
+    "module_title": "Scientific Working",
+    "lectures": [
+      "Scientific Working"
+    ],
+    "description": "• Fundamentals of scientific working\n• Phases of scientific working\n• Important factors of scientific working\n• Techniques of scientific working\n• Information gathering\n• Techniques of information gathering\n• Information resources\n• Knowledge management\n• Problem-solving and creativity techniques\n• Design, organization, and implementation of workshops and meetings\n• Communication and disturbances in workshops\n• Creative-intuitive techniques\n• Systematic-logical techniques"
+  },
+  {
+    "module_number": "13",
+    "module_title": "Production and Logistics",
+    "lectures": [
+      "Materials Management and Logistics",
+      "Production Planning and Control Systems"
+    ],
+    "description": "• Importance and instruments of materials management\n• Planning of material requirements and inventory disposition\n• Strategic procurement logistics\n• Planning of distribution logistics\n• Introduction to production planning and control\n• Fundamentals of planning and decision making\n• Strategic decisions of production planning\n• Classical production planning and control (e.g., MRP)\n• Modern production planning and control principles (e.g., Lean Production, Kanban)"
+  },
+  {
+    "module_number": "14",
+    "module_title": "Cost and Performance Accounting",
+    "lectures": [
+      "Cost and Performance Accounting"
+    ],
+    "description": "The analysis and management of costs and revenues are of particular importance for the economic success of entrepreneurial decisions. Through this module, students are enabled to apply basic methods of cost and performance accounting to real problems on the one hand. On the other hand, students can assess the range of application and the limits of these methods. A special focus is on a decision-oriented approach. Content:\n- Basic terms of cost and performance accounting\n- Calculation\n- Cost element accounting\n- Cost center accounting\n- Cost unit accounting\n- Decision support through cost and performance accounting"
+  },
+  {
+    "module_number": "15",
+    "module_title": "ERP Systems",
+    "lectures": [
+      "ERP Systems"
+    ],
+    "description": "• Definition and classification of integrated standard software\n• Architecture of modern ERP systems\n• Characteristics of ERP systems\n• Execution of ERP projects\n• Installation and operation of ERP systems\n• ERP case studies (SAP)"
+  },
+  {
+    "module_number": "16",
+    "module_title": "Database Systems",
+    "lectures": [
+      "Database Systems",
+      "Database Systems Lab"
+    ],
+    "description": "• Data Modeling\n• ER Model\n• Relational Model\n• Key Concepts\n• SQL DDL\n• SQL DML\n• SQL DRL including joins, aggregate functions, and groupings\n• Indexes\n• Transactions\n• JDBC"
+  },
+  {
+    "module_number": "17",
+    "module_title": "Software Engineering",
+    "lectures": [
+      "Software Engineering"
+    ],
+    "description": "The Software Engineering module deals with principles, methods, and tools for developing large software systems. Along the central activities for the development and management of software systems, participants should know, understand, and be able to apply these principles, methods, and tools. Content priorities are software process models, requirements management with estimation, design and architecture, implementation, and quality assurance supplemented by a consideration of software quality in general. Among the process models or methods, the focus is on agile process models or methods."
+  },
+  {
+    "module_number": "18",
+    "module_title": "Internet and Distributed Systems",
+    "lectures": [
+      "Internet and Distributed Systems"
+    ],
+    "description": "• Network technology basics: LAN, Ethernet, WLAN\n• Internet protocols: IP, TCP, UDP\n• Domain Name Service\n• Network programming\n• Web technologies: HTTP, Cookies, Content Distribution Networks\n• Network security: Encryption, Certificates, SSL\n• Web services: SOAP and REST\n• MOM Middleware\n• Parallel processing: Threads / Processes, Synchronization, Race Condition\n• Scalability\n• Cloud Computing"
+  },
+  {
+    "module_number": "19",
+    "module_title": "Accounting Law & Reporting",
+    "lectures": [
+      "Accounting Law & Reporting"
+    ],
+    "description": "Every company has to fulfill legal accounting obligations according to commercial and tax law. With a close link between commercial law and tax profit determination, it is important to meet the information needs of equity and debt providers. Decisive is a meaningful reporting that corresponds to the publication obligations. There are extensive accounting policy options, legal form-specific features, and national or international accounting regulations.\nModule contents:\n- Fundamentals of accounting law\n- Annual financial statements according to commercial and tax law\n- Comparison between HGB accounting and international accounting according to IAS/IFRS\n- Fundamentals of accounting policy and financial statement analysis"
+  },
+  {
+    "module_number": "20",
+    "module_title": "Fundamentals of Digital Business",
+    "lectures": [
+      "Fundamentals of Digital Business"
+    ],
+    "description": "In this module, the basic concepts and methods of digital business are presented.\nContents:\n• Digital Business Models\n• Digital Value Creation\n• Digital Platforms\n• Digital Products and Services\n• Fundamentals of Digital Marketing\n• Fundamentals of Digital Ecosystems\n• Business Model Evaluation\n• Legal framework for digital business models"
+  },
+  {
+    "module_number": "21",
+    "module_title": "Service-Oriented Cloud Computing",
+    "lectures": [
+      "Service-Oriented Cloud Computing"
+    ],
+    "description": "The module teaches the basics of cloud computing and service-oriented architectures. Content focuses are in particular:\n• Fundamentals and concepts of cloud computing\n• Cloud Service Models (IaaS, PaaS, SaaS)\n• Virtualization and Containerization\n• Service-oriented architectures and microservices\n• Design and operation of cloud-based applications\n• Deployment and operation models (Public/Private/Hybrid)\n• Scalability, availability, and resilience\n• Cloud Security and data protection"
+  },
+  {
+    "module_number": "22",
+    "module_title": "Software Engineering Lab",
+    "lectures": [
+      "Software Engineering Lab"
+    ],
+    "description": "The lab deepens the concepts learned in the Software Engineering module through practical application. Contents include:\n• Requirements Engineering (classic/agile)\n• Design and architecture (e.g., components, interfaces)\n• Implementation in teamwork\n• Version control and build management\n• Testing and quality assurance\n• Documentation and presentation of results"
+  },
+  {
+    "module_number": "23",
+    "module_title": "Presentation and Media Competence",
+    "lectures": [
+      "Presentation and Media Competence"
+    ],
+    "description": "The module teaches competencies for the target-group-oriented preparation and presentation of content as well as for the reflected use of media. Contents include:\n• Fundamentals of presentation techniques\n• Structuring and visualization of content\n• Rhetoric, body language, and voice\n• Media design and use\n• Dealing with digital presentation media\n• Feedback and moderation"
+  },
+  {
+    "module_number": "24",
+    "module_title": "Investment Planning and Business Simulation Game",
+    "lectures": [
+      "Investment Planning and Business Simulation Game"
+    ],
+    "description": "The module covers fundamentals of investment planning and business decision-making and applies them within the framework of a simulation game. Contents include:\n• Investment calculation methods (static/dynamic)\n• Financing and capital requirements\n• Corporate planning and key figures\n• Decision support\n• Corporate management in the simulation game (strategy, production, marketing, finance)\n• Evaluation and reflection of the simulation game results"
+  },
+  {
+    "module_number": "25",
+    "module_title": "Project Management",
+    "lectures": [
+      "Project Management"
+    ],
+    "description": "The module teaches the basics and methods of project management. Contents include:\n• Project definition and organization\n• Project planning (time, cost, resources)\n• Risk and quality management\n• Stakeholder and communication management\n• Agile and classic process models\n• Project controlling and completion\n• Tools and techniques in project management"
+  },
+  {
+    "module_number": "26",
+    "module_title": "Elective Subject",
+    "lectures": [
+      "Elective Subject"
+    ],
+    "description": "Content of the module depends on the chosen elective (offered electives vary)."
+  },
+  {
+    "module_number": "27",
+    "module_title": "Social Interaction and Employee Leadership",
+    "lectures": [
+      "Social Interaction and Employee Leadership"
+    ],
+    "description": "The module teaches the basics of social interaction as well as leadership and cooperation techniques. Contents include:\n• Communication and conversation management\n• Group processes and teamwork\n• Motivation and conflict management\n• Leadership styles and instruments\n• Employee appraisal interviews and feedback\n• Moderation and decision-making processes"
+  },
+  {
+    "module_number": "28",
+    "module_title": "Elective Area Digital Business Technology",
+    "lectures": [
+      "Elective Area Digital Business Technology"
+    ],
+    "description": "The elective area includes various in-depth modules from the field of Digital Business Technology (contents depend on the specific choice)."
+  },
+  {
+    "module_number": "29",
+    "module_title": "Elective Module: Business Intelligence - Practical Implementation of a BI Architecture",
+    "lectures": [
+      "Elective Module: Business Intelligence - Practical Implementation of a BI Architecture"
+    ],
+    "description": "The module teaches concepts and practical implementation of a Business Intelligence architecture. Contents include:\n• BI basics, key figures, and reporting\n• Data integration (ETL/ELT)\n• Data Warehouse modeling\n• OLAP and analytical evaluations\n• Dashboards and Visual Analytics\n• Architecture and tool selection\n• Practical implementation based on a continuous BI use case"
+  },
+  {
+    "module_number": "30",
+    "module_title": "Elective Module: Digital Finance",
+    "lectures": [
+      "Elective Module: Digital Finance"
+    ],
+    "description": "The module covers digital developments in the financial sector. Contents include:\n• Digital business models in Finance\n• FinTechs and platforms\n• Automation and process digitalization\n• Data-driven financial management\n• Blockchain, crypto assets, and smart contracts (overview)\n• Regulation and risks\n• Use cases and case studies"
+  },
+  {
+    "module_number": "31",
+    "module_title": "Elective Module: Supply Chain Management & Advanced Planning",
+    "lectures": [
+      "Elective Module: Supply Chain Management & Advanced Planning"
+    ],
+    "description": "The module deepens supply chain concepts and advanced planning approaches. Contents include:\n• Supply Chain Design and control\n• Coordination and collaboration in networks\n• Forecasting and inventory management\n• Advanced Planning Systems (APS)\n• Production and distribution planning\n• Performance measurement and KPIs\n• Case studies/tools for decision support"
+  },
+  {
+    "module_number": "32",
+    "module_title": "Elective Module: Data Mining & Big Data",
+    "lectures": [
+      "Elective Module: Data Mining & Big Data"
+    ],
+    "description": "The module teaches fundamentals and applications of data mining and Big Data technologies. Contents include:\n• Data preparation and feature engineering\n• Supervised/Unsupervised learning (overview)\n• Classification, regression, clustering\n• Association analysis\n• Model evaluation and validation\n• Big Data architectures and tools\n• Use cases and practical exercises"
+  },
+  {
+    "module_number": "33",
+    "module_title": "Elective Module: Application and Technology of Enterprise Information Systems",
+    "lectures": [
+      "Elective Module: Application and Technology of Enterprise Information Systems"
+    ],
+    "description": "The module deepens application scenarios and technical foundations of enterprise information systems. Contents include:\n• Architecture and integration of information systems\n• Application system classes and fields of use\n• Data and process integration\n• Interfaces, middleware, and APIs\n• Security and authorization concepts\n• Case studies and practical application"
+  },
+  {
+    "module_number": "34",
+    "module_title": "Elective Module: Implementation of Business Processes in Enterprise Information Systems",
+    "lectures": [
+      "Elective Module: Implementation of Business Processes in Enterprise Information Systems"
+    ],
+    "description": "The module covers the technical implementation and execution of modeled business processes in information systems. Contents include:\n• Process automation and workflow systems\n• BPMN/EPC transfer into executable models\n• Process engines and orchestration\n• Integration with application systems\n• Monitoring and optimization\n• Practical implementation using examples/tools"
+  },
+  {
+    "module_number": "35",
+    "module_title": "Elective Module: Internet of Things + Lab",
+    "lectures": [
+      "Elective Module: Internet of Things + Lab"
+    ],
+    "description": "The module teaches fundamentals of the Internet of Things (IoT) and deepens these in a lab. Contents include:\n• IoT architectures and communication\n• Sensors/actuators and embedded systems\n• Protocols and data transfer\n• Edge/Cloud connectivity\n• Data processing and security\n• Practical implementation of IoT applications"
+  },
+  {
+    "module_number": "36",
+    "module_title": "Project Seminar Business Informatics",
+    "lectures": [
+      "Project Seminar Business Informatics"
+    ],
+    "description": "In the project seminar, students work in teams on a practical problem from the field of business informatics. Contents include:\n• Topic identification and project definition\n• Methodical approach and project planning\n• Implementation/Prototyping\n• Documentation and scientific preparation\n• Presentation and discussion of the results"
+  },
+  {
+    "module_number": "37",
+    "module_title": "Accompanying Seminar Bachelor Thesis",
+    "lectures": [
+      "Accompanying Seminar Bachelor Thesis"
+    ],
+    "description": "The accompanying seminar supports the creation of the bachelor thesis. Contents include:\n• Topic delimitation and research question\n• Methodology and approach planning\n• Literature research and evaluation\n• Structure and writing process\n• Intermediate presentations/feedback"
+  },
+  {
+    "module_number": "38",
+    "module_title": "Bachelor Thesis (incl. Colloquium)",
+    "lectures": [
+      "Bachelor Thesis (incl. Colloquium)"
+    ],
+    "description": "Independent processing of a scientific task (bachelor thesis) as well as presentation and defense in the colloquium."
+  },
+  {
+    "module_number": "39",
+    "module_title": "Professional English PE B2",
+    "lectures": [
+      "Professional English PE B2"
+    ],
+    "description": "The module serves to further develop job-related English skills at level B2. Contents include:\n• Technical and business communication\n• Presenting and discussing\n• Written communication (emails, reports)\n• Vocabulary and grammar in a professional context\n• Listening/reading comprehension and interaction"
+  }
+]

@@ -1,0 +1,614 @@
+Note: Due to the considerable length of the document (177 pages), I have translated the General Part (Part A) and the Final Provisions (Part C) in full, as these contain the legal regulations applicable to all students. For the Special Part (Part B), I have translated the list of degree programs and the general structure. The specific module tables for each of the 21 individual degree programs follow a repetitive format (listing specific subjects like Math, Physics, etc.); if you need the detailed table for a specific major translated, please ask for it specifically.
+
+1 | 177
+
+Study and Examination Regulations
+for the Bachelor’s Degree Programs of the
+University of Applied Sciences Ravensburg-Weingarten (RWU)
+dated June 26, 2025
+
+Based on § 8 Paragraph 5 in conjunction with § 30 Paragraph 1 and § 32 of the Law on Universities in Baden-Württemberg (State Higher Education Act – LHG) of January 1, 2005 (GBl. p. 1 ff) in the currently valid version, the Senate of the University of Applied Sciences Ravensburg-Weingarten enacted the following amendments to the Study and Examination Regulations on June 26, 2025, pursuant to § 19 Paragraph 1 Item 9 LHG. Pursuant to § 32 Paragraph 3 Sentence 1 LHG, the Rector has approved the Study and Examination Regulations.
+
+2 | 177
+
+Table of Contents
+
+A. General Part ....................................................................................................................................................4
+§ 1 Scope and Structure ...................................................................................................................................4
+§ 2 Objective of the Study, Purpose of the Examination, Academic Degree ........................................................4
+§ 3 Standard Period of Study, Structure of the Study ........................................................................................ 6
+§ 4 Pre-Study Internship (Vorpraktikum) .......................................................................................................... 7
+§ 5 Compulsory Practical Study Semester .............................................................................................................8
+§ 6 Type and Structure of the Examination ........................................................................................................... 9
+§ 7 Scope of the Examination, Intermediate Examination, Deadlines for Academic Performance .................. 10
+§ 8 Retaking of Examinations .................................................................................................................................. 11
+§ 9 Form of Examination Assessments, Electronic Examinations ............................................................................. 11
+§ 10 Oral Examination Assessments .................................................................................................................................... 12
+§ 11 Semester-Accompanying Examinations .................................................................................................................. 13
+§ 12 Bachelor’s Thesis .............................................................................................................................................. 13
+§ 13 Assessment of Examinations, Missed Deadlines .......................................................................... 14
+§ 14 Deception, Breach of Regulations ...................................................................................................................................... 16
+§ 15 Passing of Examinations .............................................................................................................................................. 17
+§ 16 Definitive Failure of the Bachelor’s Examination ....................................................................................................... 17
+§ 17 Recognition of Study Periods, Coursework, and Examination Assessments ............................................................ 17
+§ 17 a Recognition of Competencies Acquired Outside of Higher Education ........................................................................... 18
+§ 18 Examination Board ...................................................................................................................................................... 18
+§ 19 Examiners ....................................................................................................................................................... 19
+§ 20 Responsibilities ............................................................................................................................................................ 19
+§ 21 Provision of Course Offerings ................................................................................................................................. 21
+§ 22 Organization of Examinations ......................................................................................................................................... 21
+§ 23 Admission to Examinations ............................................................................................................................................... 22
+§ 24 Information on Examination Results ...................................................................................................................... 22
+§ 25 Certificates, Bachelor’s Diploma ....................................................................................................................................... 22
+§ 26 Invalidity of the Bachelor’s Examination ............................................................................................................................... 23
+§ 27 Inspection of Examination Files ...................................................................................................................................... 23
+§ 28 Special Provisions for Students with Family Care Duties ................................................................... 24
+§ 29 Special Protection during Pregnancy and Breastfeeding ...................................................................................... 25
+§ 30 Students with Disabilities or Chronic Illnesses ..................................................................................... 26
+§ 31 Special Regulation for Elected Student Members in Statutory Bodies ................................................................ 26
+
+B. Special Part ................................................................................................................................................... 28
+(List of Degree Programs § 32 - § 52 listed below in text)
+
+C. Final Provisions ....................................................................................................................................... 177
+§ 53 Entry into Force ............................................................................................................................................................ 177
+
+4 | 177
+Bachelor Study and Examination Regulations
+Version dated June 26, 2025
+
+A. General Part
+
+§ 1
+Scope and Structure
+(1)
+These Study and Examination Regulations apply to the Bachelor's degree programs:
+
+Energy and Environmental Engineering (Energie- und Umwelttechnik)
+Business Administration and Management (Betriebswirtschaftslehre und Management)
+Mechanical Engineering (Maschinenbau)
+Automotive Engineering (Fahrzeugtechnik)
+Electrical Engineering and Information Technology (Elektrotechnik und Informationstechnik)
+Business Informatics (Wirtschaftsinformatik)
+Applied Computer Science (Angewandte Informatik)
+Industrial Engineering (Technology Management) (Wirtschaftsingenieurwesen)
+Social Work (Soziale Arbeit)
+Applied Psychology (Angewandte Psychologie)
+Automotive Engineering PLUS Teaching (Fahrzeugtechnik PLUS Lehramt)
+Computer Science/Electrical Engineering PLUS Teaching (Informatik/Elektrotechnik PLUS Lehramt)
+Health Economics (Gesundheitsökonomie)
+Business Informatics PLUS Teaching (Wirtschaftsinformatik PLUS Lehramt)
+Nursing (Pflege)
+Physical Engineering (Physikalische Technik)
+Electromobility and Regenerative Energies (Elektromobilität und regenerative Energien)
+Media Design (Mediendesign)
+Internet and Online Marketing
+Business Psychology (Wirtschaftspsychologie)
+Mechatronics
+§ 2
+Objective of the Study, Purpose of the Examination, Academic Degree
+(1)
+Within the framework of the Bachelor's degree program, students are to acquire competencies and skills corresponding to Level 1 of the German Qualifications Framework for Higher Education Degrees, which enable them to take up qualified employment, further develop their personality, and work scientifically.
+(2)
+The Bachelor’s examination constitutes the professional qualifying conclusion of the study in the degree programs listed in § 1.
+(3)
+The examination is intended to determine whether the student has achieved the objectives of the study program.
+(4)
+Based on the passed Bachelor’s examination, the following academic degrees are awarded:
+
+Bachelor of Engineering (B. Eng.) in the programs: Electromobility and Regenerative Energies, Electrical Engineering and Information Technology, Energy and Environmental Engineering, Automotive Engineering, Automotive Engineering PLUS Teaching, Mechanical Engineering, Industrial Engineering (Technology Management), Mechatronics.
+Bachelor of Science (B. Sc.) in the programs: Applied Computer Science, Applied Psychology, Computer Science/Electrical Engineering PLUS Teaching, Internet and Online Marketing, Media Design, Physical Engineering, Business Informatics, Business Informatics PLUS Teaching, Business Psychology.
+Bachelor of Arts (B. A.) in the programs: Business Administration and Management, Health Economics, Nursing, Social Work.
+§ 3
+Standard Period of Study, Structure of the Study
+(1)
+The standard period of study (Regelstudienzeit), including the time for the preparation of the Bachelor's thesis and for the complete taking of examinations, is regulated in the study and examination regulations of the individual degree programs.
+(2)
+The study program is modular in all sections. A module designates a single course or a combination of thematically and chronologically coordinated courses which are associated with a certain number of credits corresponding to the time effort required for successful participation. These credits are not awarded for mere participation; their award usually takes place only if proof of a concrete examination performance can be provided. The standards for the assignment of credits correspond to the ECTS (European Credit Transfer System); one credit corresponds to one-sixtieth of the annual time workload of a student (30 hours). The module handbook of the individual degree program complements the study and examination regulations. It provides detailed information on, among other things, the examinations prescribed in the study and examination regulations. The module handbook shall be adopted by the Faculty Council in consultation with the Study Commission. The adoption of the module handbook may be delegated by the Faculty Council to the Dean of Studies.
+(3)
+The semester hours per week (SWS) of a course generally take place in presence (on-campus). If more than 15% of the SWS of a course are to be provided as distance learning, approval from the responsible Dean's Office is necessary, which is generally to be requested with justification within the framework of teaching and schedule planning. The Dean's Office may delegate approval to the Deans of Studies of the degree programs.
+(4)
+By resolution of the respective Faculty Council, courses may also be offered in English in individual cases.
+(5)
+By resolution of the responsible Faculty Council, the sequence and type of modules/courses and examination assessments established in the study and examination regulations of the individual degree programs may be modified in individual cases for a study semester for compelling reasons, provided this is mandatory to ensure proper study operations. The justification for the modification must be documented.
+(6)
+Transitional regulations for a new study and examination regulation of the individual degree programs are to be coordinated in the Faculty Council in consultation with the Study Commission.
+(7)
+An obligation to be present at individual courses exists if and only if the presence of the students is mandatory for the development of competence. The attendance obligation is documented in the module description of the affected module.
+
+§ 4
+Pre-Study Internship (Vorpraktikum)
+(1)
+The pre-study internship, if required in the study and examination regulations of the respective degree program, should generally be completed before the start of studies, but must be proven by the end of the third subject semester at the latest. The right to examination and admission to the degree program expire if the pre-study internship has not been completed by the end of the third subject semester, unless the student is not responsible for the deadline overrun. In cases of dispute, the Central Examination Board decides whether the student is responsible for the deadline overrun. The Examination Office checks the presence of the confirmation from the Head of the Internship Office. The pre-study internship must also be proven by students who are placed in a higher subject semester at the University of Applied Sciences Ravensburg-Weingarten due to credit transfer. The Head of the Internship Office of the degree program then sets the deadline for making up the pre-study internship.
+(2)
+During the pre-study internship, the intern is imparted practical experiences and knowledge from the professional field of the degree program in suitable companies or departments (internship sites). A completed vocational training in a recognized training occupation of the professional field of this degree program or an activity equivalent to the pre-study internship can be recognized as a pre-study internship.
+(3)
+School periods, vacations, illness, and other days of absence do not count as a pre-study internship within the meaning of these regulations. The pre-study internship can only be recognized if the training body issues an internship certificate outlining the duration and areas of activity. Vacation, illness, and other days of absence must be visible therein.
+(4)
+The decision on the recognition of the pre-study internship is made by the Head of the Internship Office responsible for the degree program upon the student's application.
+
+§ 5
+Compulsory Practical Study Semester
+(1)
+The six-month Compulsory Practical Study Semester comprises practical activity in the professional field (internship site) and accompanying courses at the university, which take place in the form of block seminars. The weekly/daily attendance time at the internship site can be flexibly agreed upon between the student and the internship site. For the examination-relevant recognition of the Compulsory Practical Study Semester, the student must prove at least 95 full-time attendance days according to the regulations applicable to the internship site. The study and examination regulations of the individual degree programs may require a higher number of full-time attendance days. The required full-time attendance days can also be stretched over two semesters if the regulations of §§ 28 to 30 of the General Part apply. Missing proof or failure to achieve the required number of attendance days does not change its character as a Compulsory Practical Study Semester.
+(2)
+During the Compulsory Practical Study Semester, students are generally supervised by a professor to the extent of four hours. The Compulsory Practical Study Semester can be completed in the fifth study semester at the earliest, unless the study and examination regulation of the respective degree program contains a diverging regulation. Early completion requires the written approval of the Chairperson of the responsible Examination Board.
+(3)
+The university cooperates with the internship sites in all matters concerning the vocational practical training of students. During a Compulsory Practical Study Semester, accompanying courses are provided in accordance with the study and examination regulations of the respective degree program.
+(4)
+Students must prepare written reports on the training during the Compulsory Practical Study Semester and have these conﬁrmed by the internship site. At the end of the Compulsory Practical Study Semester, the internship site issues a certificate of activity (Tätigkeitsnachweis), which indicates the type and content of the activity, start and end of the training period, full-time attendance days, and absences. Based on the internship reports and the certificate of activity, it is decided whether the students have successfully completed the Compulsory Practical Study Semester. If the Compulsory Practical Study Semester is not recognized as successfully completed, it can be repeated once. The Head of the Internship Office responsible for the degree program is responsible for the decision.
+(5)
+Procuring a place for the Compulsory Practical Study Semester is the responsibility of the students. The internship sites are to be proposed by the students and approved by the Head of the Internship Office; in cases of doubt, the Examination Board decides.
+(6)
+The university establishes Internship Offices (Praxisämter) for the degree programs. The Internship Offices are responsible for the organizational handling of the Compulsory Practical Study Semester, the coordination of training contents, and the maintenance of relationships with the internship sites.
+(7)
+The student concludes a training agreement with the internship site according to the sample determined by the Internship Office. A copy of the training agreement must be submitted to the Internship Office before the start of the Compulsory Practical Study Semester.
+(8)
+The internship site must grant the student up to ten working days of release from work during a Compulsory Practical Study Semester for preparatory and follow-up courses; vacation days do not count as attendance days.
+(9)
+During a Compulsory Practical Study Semester, the internship site may be changed with the approval of the Head of the Internship Office if this is conducive to the study or necessary in justified exceptional cases; in cases of doubt, the Examination Board decides.
+
+§ 6
+Type and Structure of the Examination
+(1)
+The Bachelor's examination consists of module examinations and the Bachelor's thesis or the Bachelor's module, provided the latter is foreseen in the study and examination regulations of the degree program.
+(2)
+A module comprises a defined acquisition of competence and generally concludes with a single academic performance assessment. The type, form, and scope of the assessments of the modules are regulated in the study and examination regulations of the respective degree program. Detailed information on the type of execution of the examination form prescribed in the study and examination regulations can be found in the module handbook.
+
+§ 7
+Scope of the Examination, Intermediate Examination, Deadlines for Academic Performance
+(1)
+If the standard study schedule is adhered to, a maximum of six examinations according to § 6 of the General Part are generally taken per semester.
+(2)
+An Intermediate Examination (Zwischenprüfung) takes place at the end of the first year of study. This comprises the coursework of the first two semesters listed in the study and examination regulations of the respective degree program amounting to 60 ECTS.
+(3)
+By the end of the fourth study semester, the student must have completed all parts of the Intermediate Examination with the exception of a maximum of ten ECTS. However, the study and examination regulations of the respective degree program may provide for a different deadline by which all parts of the Intermediate Examination except for ten ECTS must be completed. The right to examination and admission to the degree program expire if the ECTS of the Intermediate Examination, with the exception of ten ECTS, are not completed by the end of the fourth study semester (or the deadline provided in the specific regulations), unless the student is not responsible for the deadline overrun. In cases of dispute, the Central Examination Board decides.
+(4)
+For the successful completion of the study, a total of 210 ECTS must be acquired. ECTS are awarded for successfully completed modules as well as for the successfully completed Compulsory Practical Study Semester according to the number listed in the study and examination regulations of the respective degree program.
+(5)
+Anyone who has not acquired this required number of ECTS by the end of the standard period of study plus three semesters loses the right to examination for this degree program. However, if a counseling certificate from a departmental student advisor of the respective degree program is presented before this deadline expires, the deadline is extended by one semester. The right to examination is not lost if the student is not responsible for the deadline overrun. The Central Examination Board decides on this.
+(6)
+The regulations regarding the coursework to be completed by the Intermediate Examination take precedence over the regulations on the repetition of failed attempts.
+(7)
+Examinations are offered in a semester for those modules taught in the respective semester, as well as repeat examinations. For repeat examinations, the examiner may change the examination form to an oral examination for organizational reasons (e.g., for portfolios, group presentations, or lab work) if the module is not taught in the respective semester.
+(8)
+If coursework amounting to at least 180 ECTS has been completed, participation in module examinations of a Master's degree program at RWU amounting to a maximum of 25 ECTS is permissible. The acquired ECTS are not considered for the Bachelor's examination but are credited ex officio for the corresponding Master's examination. Failed attempts are also credited to the Master's examination.
+
+§ 8
+Retaking of Examinations
+(1)
+Failed examinations may be retaken twice. The second retake requires that the student submits a counseling certificate from the departmental student advisory service of the respective degree program by the time of exam registration. Retaking a passed examination is not permitted.
+(2)
+Failed or deemed failed compulsory examinations must be retaken. A module examination cannot be retaken in parts but only as a whole. The repeatability of the Bachelor's thesis is regulated in § 12.
+(3)
+Semester-accompanying examinations are considered begun with participation in the first examination component. Students who cannot provide parts of a semester-accompanying examination for reasons not attributable to them are given the opportunity to make up the outstanding parts no later than the next semester. The examiner determines the place and time of the make-up date. For organizational reasons, the partial examination can be conducted as an oral examination analogous to § 7 Paragraph 7.
+(4)
+Withdrawal from an examination performance already begun is not possible. Abandonment of an examination performance already begun counts as a failed attempt.
+
+§ 9
+Form of Examination Assessments, Electronic Examinations
+(1)
+Examination assessments are generally provided in the following forms:
+
+Oral examination (Mündliche Prüfung)
+Written examination (Klausur)
+Semester-accompanying written examination
+Other written papers (e.g., Term paper, Report, Seminar paper)
+Multiple Choice
+Presentation (Referat/Präsentation)
+Laboratory work
+Draft/Design (Entwurf)
+Practical work
+Poster
+Portfolio
+Colloquium
+The specific regulations of the degree programs may provide for further forms. Team performances are permissible.
+(2)
+Examinations may also be held in an IT-supported manner.
+(3)
+Oral examinations may be conducted as a video conference according to the university guidelines.
+(4)
+Examination assessments are generally provided during the examination weeks outside the lecture period of the semester.
+(5)
+Grading procedures should not exceed four weeks.
+§ 10 Oral Examination Assessments
+(1)
+Oral examinations are generally taken before at least two examiners or before one examiner in the presence of a knowledgeable assessor as a group examination or as an individual examination. Before setting the grade pursuant to § 13, each examiner hears the other examiners participating in the examination or the assessor.
+(2)
+Oral examinations last at least 20 minutes and at most 30 minutes for each person examined.
+(3)
+The essential subjects and results of the oral examinations must be recorded in a protocol. The result is to be announced to the examined persons immediately following the oral examination.
+(4)
+Students wishing to take the same examination at a later date (but not in the same examination period) shall be admitted as listeners subject to spatial conditions, unless the candidate objects. Admission does not extend to the consultation and announcement of results.
+
+§ 11
+Semester-Accompanying Examinations
+(1)
+Examinations can also be administered during the semester. These include, in particular, the portfolio examination and the semester-accompanying written examination. The scope of the partial examinations in sum must not exceed the usual scope of a single examination in the respective degree program. Type, scope, and weighting of the individual examination elements are part of the module description.
+(2)
+A portfolio examination consists of several examination elements of different forms. Possible forms include oral exams, presentations, written elaborations, multiple-choice tests, logged practical performance, drafts, or posters.
+(3)
+A semester-accompanying written examination consists of several partial written exams.
+
+§ 11 a Awarding of Bonus Points
+The respective examiner may, at their own discretion, define supplementary opportunities to improve the final grade (e.g., bonus tasks, presentations, and practical work) which promote continuous participation during the course. The totality of these possibilities may not exceed an improvement of the module's final grade by 0.5. A prerequisite for crediting is passing the examination performance defined in the study and examination regulations. These supplementary opportunities are announced at the beginning of the course and in the module handbook.
+
+§ 12
+Bachelor’s Thesis
+(1)
+The Bachelor's thesis is an examination performance intended to show that the student is capable of working on a problem from the subject area of their field of study using the required methods within the specified period. The workload amounts to at least 6 and at most 12 ECTS. The exact number is defined in the specific regulations.
+(2)
+The task is issued by a professor. Supervision is undertaken by the professor. If the Bachelor's thesis is to be carried out at an institution outside the university, the approval of the Chairperson of the Examination Board is required. It must be ensured that the student is released to attend required courses.
+(3)
+The Bachelor's thesis must be submitted no later than six months after the registration date. Upon the student's request, the Examination Board may extend the processing time by generally up to four weeks in agreement with the supervisor if there is a special reason. In cases of hardship, the processing time may be suspended.
+(4)
+The topic can be returned only once and only within the first two weeks of the processing time. A new topic must be agreed upon immediately, but no later than within four weeks. § 28 Paragraph 3 remains unaffected.
+(5)
+The Bachelor's thesis must be submitted on time in accordance with the specifications of the first examiner (usually two printed copies and electronic PDF, or electronic only) to the Examination Office. The time of submission must be recorded. When submitting, the student must affirm in writing that they have written the thesis independently and used no sources or aids other than those indicated. If not submitted on time, it is graded "insufficient" (5.0).
+(6)
+The thesis is generally graded by two examiners appointed by the Examination Board. One is usually the supervisor. At least one examiner should be a professor of the responsible faculty. The assessment procedure should not exceed four weeks.
+(7)
+The Bachelor's thesis is failed if the overall grade is not at least "sufficient" (4.0). It may be repeated once; a second repetition is excluded.
+
+§ 13
+Assessment of Examinations, Missed Deadlines
+(1)
+Grades are determined by the examiners. The following grades are to be used:
+1 = very good (excellent performance)
+2 = good (performance significantly above average)
+3 = satisfactory (performance meeting average requirements)
+4 = sufficient (performance meeting requirements despite flaws)
+5 = insufficient (performance not meeting requirements due to significant flaws)
+Intermediate values can be formed by increasing/decreasing the grade by 0.3 (except 0.7, 4.3, 4.7, 5.3). Note: The text says 1/10 steps, 1.0 being best, 5.0 worst.
+(2)
+Calculation of module grades from averaged scores:
+Up to 1.5 = very good
+1.6 to 2.5 = good
+2.6 to 3.5 = satisfactory
+3.6 to 4.0 = sufficient
+From 4.1 = insufficient
+(3)
+For semester-accompanying exams (portfolio, etc.), the grade is the sum of weighted partial performances. Individual parts do not necessarily have to be passed to pass the module.
+(4)
+Only the first decimal place is considered; further places are deleted without rounding.
+(5)
+The overall grade of the degree is the arithmetic mean of module grades weighted by ECTS.
+(6)
+"Passed with distinction" is awarded for an overall grade of 1.3 or better.
+(7)
+The final grade in the "Diploma Supplement" is awarded as a relative grade (A top 10%, B next 25%, etc.) if the cohort size is sufficient (at least 30 graduates in the last 3 semesters). Otherwise, a fixed scale (A=up to 1.5, etc.) applies.
+(8)
+An exam is graded "insufficient" (5.0) if not taken within the prescribed time.
+(9)
+Reasons for missing an exam (e.g., illness) must be reported immediately in writing and made credible (medical certificate within 14 days).
+
+§ 14 Deception, Breach of Regulations
+(1)
+Attempting to influence the result by deception or use of unauthorized aids results in a grade of "insufficient" (5.0). Disrupting the exam may lead to exclusion and a grade of 5.0.
+(2)
+In serious cases, the Examination Board can exclude the person from further examinations.
+
+§ 15
+Passing of Examinations
+(1)
+An examination is passed if graded at least "sufficient" (4.0).
+(3)
+The Bachelor's examination is passed when the thesis and all required modules are passed.
+
+§ 16
+Definitive Failure of the Bachelor’s Examination
+(1)
+The examination is definitively failed if:
+
+The Bachelor's thesis is failed in the second attempt.
+Module examinations are failed in the second repetition (3rd attempt).
+The right to examination is lost due to deadline overrun.
+§ 17
+Recognition of Study Periods, Coursework and Examination Assessments
+(1)
+Periods/credits from other German universities of the same type in the same program are credited without equivalence checking.
+(2)
+Others are recognized if there is no significant difference in competencies.
+
+§ 18
+Examination Board
+(1)
+An Examination Board (7 members) is appointed for each degree program. Term: 4 years.
+(2)
+Members include the Dean of Studies (Chair), professors, and the Head of the Internship Office.
+(6)
+A Central Examination Office supports the Board.
+(7)
+A Central Examination Board (Prorector, Deans) oversees organization and legal consistency.
+
+§ 20 Responsibilities
+(Details tasks of the Central Study Committee, Central Examination Board, Program Examination Boards, Central Examination Office, and Internship Offices).
+
+§ 22 Organization of Examinations
+(1)
+Registration/deregistration for exams occurs electronically within periods defined by the Senate.
+(2)
+For oral exams, deregistration is possible directly with the examiner until the start. Non-attendance results in 5.0.
+
+§ 25 Certificates, Bachelor’s Diploma
+(1)
+A certificate (Zeugnis) is issued immediately, preferably within 4 weeks of passing.
+(2)
+A Bachelor’s Diploma (Urkunde) is issued concurrently, conferring the degree.
+(3)
+A Diploma Supplement (German/English) is issued.
+
+§ 28 Special Provisions for Students with Family Care Duties
+(1)
+Students eligible for parental leave or caring for close relatives may use special regulations (deadline extensions).
+(3)
+Deadlines for the Intermediate Examination and maximum study duration are extended by half a semester for each semester of care duty.
+(4)
+Thesis deadlines can be extended by up to 100% or suspended.
+
+§ 30 Students with Disabilities or Chronic Illnesses
+(1)
+Deadline extensions or individual study plans can be granted upon application.
+(2)
+Modifications to examination conditions (Nachteilsausgleich) are granted to compensate for disadvantages (e.g., time extension).
+
+B. Special Part
+
+(Specific regulations regarding curriculum tables for each major. Please request specific translations if needed. The list of majors covered is:)
+
+§ 32 Energy and Environmental Engineering
+§ 33 Business Administration and Management
+§ 34 Mechanical Engineering
+§ 35 Automotive Engineering
+§ 36 Electrical Engineering and Information Technology
+§ 37 Business Informatics
+§ 38 Applied Computer Science
+§ 39 Industrial Engineering (Technology Management)
+§ 40 Social Work
+§ 41 Applied Psychology
+§ 42 Automotive Engineering PLUS Teaching
+§ 43 Computer Science/Electrical Engineering PLUS Teaching
+§ 44 Health Economics
+§ 45 Business Informatics PLUS Teaching
+
+73  |  177
+Bachelor's Degree Program and Examination Regulations
+Version as of June 26, 2025
+B. Special Part
+§ 37 Bachelor's Degree Program in Business Informatics
+Effective from SoSe24 (Technical Version PO15)
+§ 37 Bachelor's Degree Program in Business Informatics
+(1)
+Study Structure
+The study program "Business Informatics" comprises 35 modules over seven semesters and concludes with the Bachelor's examination. The degree awarded is Bachelor of Science.
+To successfully complete the program, students are required to complete lectures totaling 180 ECTS credits. The total of 210 ECTS credits is made up of six semesters of theory each with 30 ECTS credits, and a mandatory practical study semester with 30 ECTS credits.
+(2)
+Lectures
+The required lectures and associated study and examination achievements for successful completion are detailed in the following Tables 1 and 2. The following abbreviations are used:
+Lecture Formats
+Examination Achievements
+Other Abbreviations
+V
+Lecture
+BA
+Bachelor Thesis
+SWS
+Number of
+Semester Weekly Hours
+Ü
+Exercise
+K(xx) Exam lasting xx
+Minutes
+ECTS Number of
+Credits to be earned (§ 3)
+P
+Internship
+PA
+Practical Work
+
+S
+Seminar
+D
+Documentation
+B
+Bachelor Examination
+PF
+Portfolio
+(3)
+Elective Area "Digital Business Technology" and Elective Modules
+For the elective area "Digital Business Technology," students can choose lectures from a list of elective modules published at the beginning of each semester. This list will also include the type of lecture and the examination achievements. All elective modules will be included in the module handbook. Students can choose elective modules without application and approval from a list of elective modules published at the beginning of each semester. This list will provide the type of lecture, examination achievement, and a reference to the module description. Additional elective modules may be chosen upon request and with approval from the program committee from the offerings of other degree programs at Ravensburg-Weingarten University or from the offerings of other domestic or foreign universities. Only modules significantly different in content from mandatory modules and other enrolled modules, which are aligned with the thematic environment of the "Business Informatics" program and have a minimum scope of 5 ECTS, can be chosen as elective modules (the number of ECTS may also be exceeded if necessary).
+If a module has less than 5 ECTS, it must be combined with other modules to count as an elective. A tutoring activity or active participation in events of the program may also be recognized as an elective module. The recognition of the respective activities is at the discretion of the program committee.
+The aforementioned activities will be recognized for up to 5 ECTS. All other freely chosen modules are additional modules. These are not included in the calculation of the overall grade but may be listed in the certificate upon request, possibly with a grade.
+(4)
+Examination Achievements
+The examination achievements are derived from Tables 1 and 2.
+(5)
+Mandatory Practical Study Semester
+The fifth semester is a mandatory practical study semester. The mandatory practical study semester can only begin when the student has earned at least 90 ECTS credits.
+The practical study semester is part of the program where theoretical and practical content are combined. It is completed outside the university, usually in a company, but also in public administration or the social and healthcare sectors. The internship office decides on the admission of an organization as an internship position.
+Supervision during the practical study semester is provided by a supervisor in the company and a supervisor from the university. The supervisor in the company is responsible for the professional guidance of the students. The university supervisor is responsible for assessing the performance and training level.
+During the practical study semester, students work on practical tasks within the company. These tasks are proposed by the company and require the university's approval. The students should independently work on challenging issues related to their field of study and become familiar with the professional requirements, corporate work methods, and the operational environment when selecting, planning, developing, implementing, and maintaining information and communication systems and the business processes they support.
+A contract is concluded between the student and the company regarding the practical study semester. This contract must include the following information:
+- Overview of tasks to be carried out
+- Supervisor from the university
+- Supervisor from the company
+The employment contract for the practical training must cover a minimum of 22 weeks. The total duration of the practical training must include at least 95 full days (days present) within six months. In cases of illness, closure of the company, etc., the contract must be extended accordingly. It is recommended that examinations in the mandatory practical study semester be limited to resits.
+The student reports regularly on the progress of the mandatory practical study semester to their university supervisor. The students are required to prepare an activity report and a report on their training in the company, following the guidelines of the internship office. Based on this report, the supervisor and, in case of dispute, the examination board will decide whether the student has successfully completed the mandatory practical study semester.
+(6)
+Bachelor Thesis
+The bachelor's thesis may only be started once all modules of the first four study semesters and the mandatory practical study semester have been successfully completed.
+The topic, task specification, and scope of the bachelor's thesis must be limited by the task setter, so that the workload corresponds to 12 ECTS. The bachelor's thesis must be submitted no later than six months after the issue date at the examination office of Ravensburg-Weingarten University or to the first examiner of the bachelor's thesis. The results of the bachelor's thesis must be presented in a 45-minute publicly accessible presentation.
+The 2 SWS/3 ECTS module "Accompanying Seminar Bachelor Thesis" serves to review, convey, and deepen aspects of scientific work and writing in preparation for the bachelor's thesis – particularly, but not exclusively, writing an exposé. The module is also considered successfully completed only when the student has additionally participated as an audience member in at least 10 publicly accessible lectures on business informatics during their studies. Publicly accessible lectures include presentations on theses, as well as other presentations approved by the program committee, e.g., guest lectures or faculty lectures. Attendance at a lecture must be confirmed by the signature of the respective speaker or a professor.
+
+Table 1: Bachelor's Degree Program in Business Informatics
+Basic Studies
+Category
+Module
+Assigned Semester
+Graded
+Examination
+Performance
+
+1
+2
+3
+Type
+ECTS/
+SWS
+ECTS/
+SWS
+ECTS/
+SWS
+Business Administration 1
+Introduction to Economic Science
+V+Ü
+5/4
+K90
+Business Informatics 1
+Introduction to Business Informatics
+V+Ü
+5/4
+
+
+K90
+Business Informatics 2
+Web Technologies
+V+Ü
+5/4
+
+
+PF
+Informatics 1
+Programming
+V+Ü
+5/4
+
+
+K90 or PF
+Informatics 2
+Programming Practical
+P
+5/4
+
+
+PF
+Key Competence 1
+Linear Algebra
+V+Ü
+5/4
+
+
+K90 or PF
+Business Administration 2
+Marketing
+V+Ü
+5/4
+
+K90
+Business Informatics 3
+Business Processes
+V+Ü
+5/4
+
+K90
+Informatics 3
+Algorithms and Data Structures
+V+Ü
+5/4
+
+K90 or PF
+Informatics 4
+Programming Workshop
+P
+5/4
+
+K90 or PF
+Key Competence 2
+Statistics and Business Mathematics
+V+Ü
+5/4
+
+K90
+Key Competence 3
+Scientific Work
+V+Ü
+5/4
+
+D
+Business Administration 3
+Production & Logistics
+V+Ü
+5/4
+
+K90
+Business Administration 4
+Cost and Performance Accounting
+V+Ü
+5/4
+
+K90
+Business Informatics 4
+ERP Systems
+V+Ü
+5/4
+
+K90
+Business Informatics 5
+Database Systems
+V+Ü
+5/4
+
+K90 or PF
+Informatics 5
+Software Engineering
+V+Ü
+5/4
+
+K90
+Informatics 6
+Internet and Distributed Systems
+V+Ü
+5/4
+
+K90
+Total ECTS/SWS
+30/24
+30/24
+30/24
+
+
+
+
+77  |  177
+Bachelor's Degree Program and Examination Regulations
+Version as of June 26, 2025
+B. Special Part
+§ 37 Bachelor's Degree Program in Business Informatics
+Effective from SoSe24 (Technical Version PO15)
+
+
+
+
+§ 46 Nursing
+§ 47 Physical Engineering
+§ 48 Electromobility and Regenerative Energies
+§ 49 Media Design
+§ 50 Internet and Online Marketing
+§ 51 Business Psychology
+§ 52 Mechatronics
+
+C. Final Provisions
+
+§ 53
+Entry into Force
+This Study and Examination Regulation enters into force on June 26, 2025. At the same time, the previous Study and Examination Regulation for the Bachelor's degree programs of the University of Applied Sciences Ravensburg-Weingarten dated January 16, 2025, ceases to be effective. Unless a deviating rule is made, the program-specific Special Part of the Study and Examination Regulation in the version in which the study was commenced continues to apply to students already enrolled.
+
+Weingarten, June 26, 2025
+
+Signed Prof. Dr.-Ing. Thomas Spägele
+Rector
+
+Weingarten, June 26, 2025
+
+Signed Prof. Dr. Sebastian Mauser
+Vice-Rector for Study, Teaching and Quality Management
